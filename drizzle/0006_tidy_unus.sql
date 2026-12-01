@@ -1,0 +1,2 @@
+CREATE INDEX `room_receipts_cafe_rate_idx` ON `room_receipts` (`cafe_id`,`kind`,`created_at`);--> statement-breakpoint
+CREATE INDEX `room_receipts_kind_expiry_idx` ON `room_receipts` (`kind`,`created_at`);

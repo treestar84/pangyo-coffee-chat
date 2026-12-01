@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "DIFFERENT": 0,
+    "ONLY": 0,
+    "PASS": 167,
+    "SAME_XYZ": 0
+  },
+  "totals": "OLD/NEW TRIANGLE COUNT 5874144 5874144 CHUNKS 167 167"
+}

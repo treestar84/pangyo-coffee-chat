@@ -1,0 +1,34 @@
+# Bounded Gravity road width correction
+
+Final model: `/workspace/shared/pangyo/v3/Pangyo_East_West_v3_roads_fixed.blend`.
+Original `Pangyo_East_West_v3_working.blend` was retained. No terrain or facade changes.
+
+## Reproducible entrypoints
+
+`road_refine.apply_width_continuity_current()` repairs the four same-name, source-connected ways of 판교역로146번길. On a fresh patch it also calls `clip_gravity_driveway_overlaps_current()`. The latter is separately callable and idempotent for models where the width correction was already applied. `apply_roads()` now includes the bounded width correction automatically. Neither patch callable saves the scene.
+
+## Width assumptions
+
+- 284225972: six OSM lanes, nominal inferred width 20.2 m retained as an interior anchor; smooth taper toward the next anchor.
+- 1306729828: four OSM lanes, nominal inferred width 13.9 m retained as an interior anchor.
+- 1306729830 and 1306729827: missing lane/width tags. The old 6 m class defaults become 13.9 m by continuity with the same named, same class, near-collinear connected road. This is inferred, not surveyed curb geometry.
+- Distinct crossing and side-road widths remain independent.
+
+The 290.90 m chain has a continuous smooth width field. Its three source-way joins have zero width disagreement and at most 0.123 mm transverse edge-coordinate mismatch. Actual mesh centerline XY and Z changed by exactly zero in the tested patch. Seven redundant flat centerline junction disks were removed, and the affected shoulders now attach directly to the pavement edges rather than beginning 30 mm below them.
+
+## Dark arc diagnosis and bounded surface clip
+
+The remaining U-shaped mark belongs to the Gravity driveway, not landcover or camera clipping. Source driveway ways 1306729824/25 meet 1306729826 at (2269.2439, -195.7990). A generated flat cap there has a 2 m radius and crosses sloped source pavement.
+
+Only duplicate visible coverage inside six actual corrected main-road footprint quads is made transparent: three driveway surfaces, 16 driveway shoulder faces, and the covered part of this cap. All original vertices, centerlines, elevations and widths remain unchanged. Every fragment outside the main-road footprint remains visible. This is a Blender/Cycles procedural material clip, not a Boolean mesh union; mesh-only exports need equivalent clipping or baking.
+
+The cap center is about 0.57 m outside the main carriageway. The strictly bounded clip retains a faint outside-footprint crescent on the driveway side. Do not claim all close intersections are artifact-free. Other road corridors were not widened or rebuilt.
+
+## Evidence
+
+- `width_continuity_QA.json`
+- `gravity_width_before.png`
+- `gravity_width_after.png`
+- `gravity_width_comparison.jpg`
+
+Final render uses the same Gravity camera, 1200×1400, Cycles 28 samples, denoising off. All Blender jobs exited after verification.

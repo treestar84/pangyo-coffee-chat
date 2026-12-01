@@ -1,0 +1,1 @@
+ALTER TABLE `status_notes` ADD `visibility` text DEFAULT 'private' NOT NULL;

@@ -1,0 +1,991 @@
+[
+  {
+    "key": "nc_pangyo_rd",
+    "name_ko": "엔씨(구 엔씨소프트) 판교 R&D센터",
+    "osm_ids": [
+      "694434544",
+      "478539437",
+      "478539439",
+      "694434545",
+      "694434546"
+    ],
+    "local_xy": [
+      2098.616,
+      443.28049999999996
+    ],
+    "ground_z": 32.64722442626953,
+    "bounds_xy": [
+      2031.613,
+      408.513,
+      2165.619,
+      478.048
+    ],
+    "extent_xy": [
+      134.00600000000009,
+      69.53500000000003
+    ],
+    "parts": [
+      {
+        "osm_id": "478539437",
+        "name": "엔씨 판교R&D센터(구 엔씨소프트) | OSM 478539437",
+        "height_m": 40.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 40.64722442626953,
+        "max_geometry_z": 72.64722442626953,
+        "levels": 10
+      },
+      {
+        "osm_id": "478539439",
+        "name": "엔씨 판교R&D센터(구 엔씨소프트) | OSM 478539439",
+        "height_m": 32.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 40.64722442626953,
+        "max_geometry_z": 64.64722442626953,
+        "levels": 8
+      },
+      {
+        "osm_id": "694434544",
+        "name": "엔씨 판교R&D센터(구 엔씨소프트) | OSM 694434544",
+        "height_m": 8.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 32.64722442626953,
+        "max_geometry_z": 40.64722442626953,
+        "levels": 2
+      },
+      {
+        "osm_id": "694434545",
+        "name": "엔씨 판교R&D센터(구 엔씨소프트) | OSM 694434545",
+        "height_m": 58.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 64.64722442626953,
+        "max_geometry_z": 90.64722442626953,
+        "levels": 12
+      },
+      {
+        "osm_id": "694434546",
+        "name": "엔씨 판교R&D센터(구 엔씨소프트) | OSM 694434546",
+        "height_m": 48.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 72.64722442626953,
+        "max_geometry_z": 80.64722442626953,
+        "levels": 12
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/694434544",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.buildingsmart.or.kr/thebim/pdf/The_BIM_06/TB_06_46_%EC%A7%80%EC%97%90%EC%8A%A4%EA%B1%B4%EC%84%A4%28%EC%A0%95%EC%97%B0%EC%84%9D%29.pdf",
+      "https://static-brand.ncsoft.com/ncsoft/p/_resource/download/esg/NC_ESG%20PLAYBOOK%202025_KOR.pdf",
+      "https://www.newswire.co.kr/newsRead.php?no=1016522&picno=578210",
+      "https://www.openstreetmap.org/way/694434544",
+      "https://www.openstreetmap.org/way/478539437",
+      "https://www.openstreetmap.org/way/478539439",
+      "https://www.openstreetmap.org/way/694434545",
+      "https://www.openstreetmap.org/way/694434546"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "ahnlab",
+    "name_ko": "안랩",
+    "osm_ids": [
+      "477387896"
+    ],
+    "local_xy": [
+      2238.109,
+      549.0785
+    ],
+    "ground_z": 39.89352035522461,
+    "bounds_xy": [
+      2221.711,
+      512.525,
+      2254.507,
+      585.632
+    ],
+    "extent_xy": [
+      32.79600000000028,
+      73.10699999999997
+    ],
+    "parts": [
+      {
+        "osm_id": "477387896",
+        "name": "안랩 | OSM 477387896",
+        "height_m": 53.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 39.89352035522461,
+        "max_geometry_z": 92.89352416992188,
+        "levels": 10
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/477387896",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.haeahn.com/ko/project/detail.do?prjctSeq=633",
+      "https://blogsabo.ahnlab.com/955?category=221762",
+      "https://www.openstreetmap.org/way/477387896"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "nexon",
+    "name_ko": "넥슨코리아",
+    "osm_ids": [
+      "453505511"
+    ],
+    "local_xy": [
+      1653.6495,
+      743.38
+    ],
+    "ground_z": 33.698211669921875,
+    "bounds_xy": [
+      1599.789,
+      721.581,
+      1707.51,
+      765.179
+    ],
+    "extent_xy": [
+      107.721,
+      43.597999999999956
+    ],
+    "parts": [
+      {
+        "osm_id": "453505511",
+        "name": "넥슨코리아 | OSM 453505511",
+        "height_m": 48.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 33.698211669921875,
+        "max_geometry_z": 81.69821166992188,
+        "levels": 10
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/453505511",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://recruit.nexon.co.jp/blog/nk%E7%B4%B9%E4%BB%8B/",
+      "https://design.co.kr/article/108403/",
+      "https://www.openstreetmap.org/way/453505511"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "hwarang_park",
+    "name_ko": "화랑공원",
+    "osm_ids": [
+      "478540819"
+    ],
+    "local_xy": [
+      1765.8645000000001,
+      209.2335
+    ],
+    "ground_z": 33.55379867553711,
+    "bounds_xy": [
+      1593.511,
+      -79.286,
+      1938.218,
+      497.753
+    ],
+    "extent_xy": [
+      344.7070000000001,
+      577.039
+    ],
+    "parts": [
+      {
+        "osm_id": "478540819",
+        "name": "Green area OSM 478540819",
+        "height_m": null,
+        "height_source": null,
+        "min_geometry_z": 33.55379867553711,
+        "max_geometry_z": 53.11326217651367,
+        "levels": null
+      },
+      {
+        "osm_id": "478540819",
+        "name": "V3 Hwarang park | OSM 478540819",
+        "height_m": null,
+        "height_source": null,
+        "min_geometry_z": 33.553836822509766,
+        "max_geometry_z": 53.113407135009766,
+        "levels": null
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/478540819",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.seongnam.go.kr/contents/down/History/HistoryOfSeongnamCity_10.pdf",
+      "https://snvision.seongnam.go.kr/5129",
+      "https://snvision.seongnam.go.kr/ins_photo.html?f_uid=8494&mode=view&psc=",
+      "https://www.openstreetmap.org/way/478540819"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "courtyard",
+    "name_ko": "코트야드 바이 메리어트 서울 판교 · 미래에셋 센터",
+    "osm_ids": [
+      "342480631"
+    ],
+    "local_xy": [
+      2285.044,
+      227.43099999999998
+    ],
+    "ground_z": 37.733699798583984,
+    "bounds_xy": [
+      2254.01,
+      209.446,
+      2316.078,
+      245.416
+    ],
+    "extent_xy": [
+      62.067999999999756,
+      35.97
+    ],
+    "parts": [
+      {
+        "osm_id": "342480631",
+        "name": "Courtyard by Marriott Seoul Pangyo | 342480631",
+        "height_m": 65.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 37.733699798583984,
+        "max_geometry_z": 102.73369598388672,
+        "levels": 16
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/342480631",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.marriott.com/en-us/hotels/selpn-courtyard-seoul-pangyo/overview/",
+      "https://junglim.com/courtyard-by-marriott-seoul-pangyo/",
+      "https://re1.miraeasset.com/upload/1528186337413.pdf",
+      "https://www.openstreetmap.org/way/342480631"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "gravity_josun",
+    "name_ko": "그래비티 조선 서울 판교",
+    "osm_ids": [
+      "1306729813"
+    ],
+    "local_xy": [
+      2222.5295,
+      -233.858
+    ],
+    "ground_z": 42.325782775878906,
+    "bounds_xy": [
+      2202.018,
+      -248.758,
+      2243.041,
+      -218.958
+    ],
+    "extent_xy": [
+      41.02300000000014,
+      29.80000000000001
+    ],
+    "parts": [
+      {
+        "osm_id": "1306729813",
+        "name": "GRAVITY JOSUN Seoul Pangyo, Autograph Collection | 1306729813",
+        "height_m": 69.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 42.325782775878906,
+        "max_geometry_z": 111.3257827758789,
+        "levels": 18
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/1306729813",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://grp.josunhotel.com/about/aboutUs.do",
+      "https://www.marriott.com/en-us/hotels/selay-gravity-josun-seoul-pangyo-autograph-collection/overview/",
+      "https://www.gansam.com/eng/works/work.php?idx=2143&ptype=view",
+      "https://www.shinsegaegroupnewsroom.com/gravity-seoul-pangyo-autograph-collection-2/",
+      "https://www.openstreetmap.org/way/1306729813"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "sk_hub",
+    "name_ko": "판교 SK HUB",
+    "osm_ids": [
+      "455074783",
+      "455074780",
+      "455074778"
+    ],
+    "local_xy": [
+      2108.9995,
+      -469.15
+    ],
+    "ground_z": 48.728736877441406,
+    "bounds_xy": [
+      2061.939,
+      -558.728,
+      2156.06,
+      -379.572
+    ],
+    "extent_xy": [
+      94.1210000000001,
+      179.15599999999995
+    ],
+    "parts": [
+      {
+        "osm_id": "455074778",
+        "name": "Pangyo Station SK HUB | 455074778",
+        "height_m": 24.0,
+        "height_source": "osm_levels",
+        "min_geometry_z": 51.55492401123047,
+        "max_geometry_z": 75.55492401123047,
+        "levels": 8
+      },
+      {
+        "osm_id": "455074780",
+        "name": "Pangyo Station SK HUB | 455074780",
+        "height_m": 24.0,
+        "height_source": "osm_levels",
+        "min_geometry_z": 48.728736877441406,
+        "max_geometry_z": 72.7287368774414,
+        "levels": 8
+      },
+      {
+        "osm_id": "455074783",
+        "name": "Pangyo Station SK HUB | 455074783",
+        "height_m": 24.0,
+        "height_source": "osm_levels",
+        "min_geometry_z": 48.74280548095703,
+        "max_geometry_z": 72.74280548095703,
+        "levels": 8
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/455074783",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.winche.co.kr/pages/web/product/product_construction_detail.asp?bSeq=63",
+      "https://www.seongnam.go.kr/contents/down/10236_1.pdf",
+      "https://www.openstreetmap.org/way/455074783",
+      "https://www.openstreetmap.org/way/455074780",
+      "https://www.openstreetmap.org/way/455074778"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "techone",
+    "name_ko": "판교 테크원 타워",
+    "osm_ids": [
+      "659687065"
+    ],
+    "local_xy": [
+      2403.1105,
+      1.1954999999999991
+    ],
+    "ground_z": 39.52286148071289,
+    "bounds_xy": [
+      2353.908,
+      -53.759,
+      2452.313,
+      56.15
+    ],
+    "extent_xy": [
+      98.4050000000002,
+      109.90899999999999
+    ],
+    "parts": [
+      {
+        "osm_id": "659687065",
+        "name": "판교 테크원타워 | OSM 659687065",
+        "height_m": 67.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 39.52286148071289,
+        "max_geometry_z": 105.12286376953125,
+        "levels": 15
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/659687065",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://kiramonthly.com/2073",
+      "https://kind.krx.co.kr/external/2026/02/04/000866/20260204002482/00591.htm",
+      "https://www.cushmanwakefield.com/ko-kr/south-korea/news/2025/10/cushman-and-wakefield-successfully-completes-advisory-for-sale-of-pangyo-tech-one",
+      "https://www.openstreetmap.org/way/659687065"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "kakao_agit",
+    "name_ko": "카카오 판교아지트",
+    "osm_ids": [
+      "659687063"
+    ],
+    "local_xy": [
+      2255.487,
+      5.229500000000002
+    ],
+    "ground_z": 39.9805793762207,
+    "bounds_xy": [
+      2210.289,
+      -50.153,
+      2300.685,
+      60.612
+    ],
+    "extent_xy": [
+      90.39599999999973,
+      110.765
+    ],
+    "parts": [
+      {
+        "osm_id": "659687063",
+        "name": "카카오 판교아지트 | OSM 659687063",
+        "height_m": 66.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 39.9805793762207,
+        "max_geometry_z": 104.58058166503906,
+        "levels": 15
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/659687063",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://kiramonthly.com/2073",
+      "https://www.jll.com/ko-kr/newsroom/jll-kakao-new-building-pangyo",
+      "https://www.kakaocorp.com/page/detail/11342",
+      "https://www.openstreetmap.org/way/659687063"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "alphadom_tower",
+    "name_ko": "알파돔타워",
+    "osm_ids": [
+      "1087134311"
+    ],
+    "local_xy": [
+      2240.6195,
+      -136.76500000000001
+    ],
+    "ground_z": 41.75445556640625,
+    "bounds_xy": [
+      2204.297,
+      -170.122,
+      2276.942,
+      -103.408
+    ],
+    "extent_xy": [
+      72.64499999999998,
+      66.71400000000001
+    ],
+    "parts": [
+      {
+        "osm_id": "1087134311",
+        "name": "알파돔타워 | 1087134311",
+        "height_m": 68.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 41.75445556640625,
+        "max_geometry_z": 109.75445556640625,
+        "levels": 15
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v3 refined source-based geographic interpretation",
+    "source": "https://www.openstreetmap.org/way/1087134311",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://rei-korea.com/asset/asset.asp?act=sub_1_2&cno=227",
+      "https://www.openstreetmap.org/way/1087134311"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "alpharium_residential",
+    "name_ko": "판교 알파리움 주거단지",
+    "osm_ids": [
+      "454615764",
+      "454615765",
+      "454615766",
+      "454615767",
+      "454615768",
+      "454681183",
+      "454681184",
+      "454681185",
+      "454681186",
+      "454681187"
+    ],
+    "local_xy": [
+      2044.9005000000002,
+      -96.555
+    ],
+    "ground_z": 36.46759796142578,
+    "bounds_xy": [
+      1937.622,
+      -266.557,
+      2152.179,
+      73.447
+    ],
+    "extent_xy": [
+      214.55700000000002,
+      340.004
+    ],
+    "parts": [
+      {
+        "osm_id": "454681187",
+        "name": "ALPHARIUM RESIDENTIAL · 101 | OSM 454681187",
+        "height_m": 57.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 36.46759796142578,
+        "max_geometry_z": 93.46759796142578,
+        "levels": 18
+      },
+      {
+        "osm_id": "454681186",
+        "name": "ALPHARIUM RESIDENTIAL · 102 | OSM 454681186",
+        "height_m": 58.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 38.450077056884766,
+        "max_geometry_z": 96.4500732421875,
+        "levels": 18
+      },
+      {
+        "osm_id": "454681184",
+        "name": "ALPHARIUM RESIDENTIAL · 103 | OSM 454681184",
+        "height_m": 58.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 39.16046142578125,
+        "max_geometry_z": 97.16046142578125,
+        "levels": 18
+      },
+      {
+        "osm_id": "454681183",
+        "name": "ALPHARIUM RESIDENTIAL · 104 | OSM 454681183",
+        "height_m": 61.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 41.783843994140625,
+        "max_geometry_z": 102.78384399414062,
+        "levels": 19
+      },
+      {
+        "osm_id": "454681185",
+        "name": "ALPHARIUM RESIDENTIAL · 105 | OSM 454681185",
+        "height_m": 57.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 38.91791915893555,
+        "max_geometry_z": 95.91791534423828,
+        "levels": 18
+      },
+      {
+        "osm_id": "454615768",
+        "name": "ALPHARIUM RESIDENTIAL · 201 | OSM 454615768",
+        "height_m": 61.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 39.31865310668945,
+        "max_geometry_z": 100.31864929199219,
+        "levels": 19
+      },
+      {
+        "osm_id": "454615767",
+        "name": "ALPHARIUM RESIDENTIAL · 202 | OSM 454615767",
+        "height_m": 64.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 44.6446418762207,
+        "max_geometry_z": 108.64463806152344,
+        "levels": 20
+      },
+      {
+        "osm_id": "454615766",
+        "name": "ALPHARIUM RESIDENTIAL · 203 | OSM 454615766",
+        "height_m": 64.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 42.14707946777344,
+        "max_geometry_z": 106.14707946777344,
+        "levels": 20
+      },
+      {
+        "osm_id": "454615765",
+        "name": "ALPHARIUM RESIDENTIAL · 204 | OSM 454615765",
+        "height_m": 64.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 38.79030227661133,
+        "max_geometry_z": 102.79029846191406,
+        "levels": 20
+      },
+      {
+        "osm_id": "454615764",
+        "name": "ALPHARIUM RESIDENTIAL · 205 | OSM 454615764",
+        "height_m": 64.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 42.80868148803711,
+        "max_geometry_z": 106.80867767333984,
+        "levels": 20
+      }
+    ],
+    "position_confidence": "Mapped OSM footprint; identity/address cross-check in source manifest",
+    "height_confidence": "OSM height where present; floor-based assumption otherwise; not surveyed",
+    "status": "v2 reference-based residential facade retained in v3; no new price or market claims",
+    "source": "https://www.openstreetmap.org/way/454615764",
+    "crs": "EPSG32652 local origin330487.915042654,4140413.2150188717;1unit1m;XeastYnorthZup",
+    "source_urls": [
+      "https://www.nec.go.kr/files/docuzen/pdf/BBS_201705020157023590.pdf",
+      "https://unifur.co.kr/wp-content/uploads/DSS-2025-CAT-Web.pdf",
+      "https://www.openstreetmap.org/way/454615764",
+      "https://www.openstreetmap.org/way/454615765",
+      "https://www.openstreetmap.org/way/454615766",
+      "https://www.openstreetmap.org/way/454615767",
+      "https://www.openstreetmap.org/way/454615768",
+      "https://www.openstreetmap.org/way/454681183",
+      "https://www.openstreetmap.org/way/454681184",
+      "https://www.openstreetmap.org/way/454681185",
+      "https://www.openstreetmap.org/way/454681186",
+      "https://www.openstreetmap.org/way/454681187"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "greits_pangyo",
+    "name_ko": "그레이츠 판교",
+    "osm_ids": [
+      "1087134310"
+    ],
+    "local_xy": [
+      2403.2975,
+      -137.945
+    ],
+    "bounds_xy": [
+      2361.219,
+      -170.702,
+      2445.376,
+      -105.188
+    ],
+    "extent_xy": [
+      84.15700000000015,
+      65.514
+    ],
+    "ground_z": 41.543617248535156,
+    "parts": [
+      {
+        "osm_id": "1087134310",
+        "name": "그레이츠 판교 | 1087134310",
+        "height_m": 67.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 41.543617248535156,
+        "max_geometry_z": 108.54361724853516,
+        "levels": 15
+      }
+    ],
+    "source_urls": [
+      "https://www.shalphareit.com/kr/sub/portfolio/assets_detail.php?idx=52",
+      "https://www.openstreetmap.org/way/1087134310"
+    ],
+    "confidence": "Location and footprint mapped in OSM; no independent survey of geometry or exact meter height.",
+    "status": "v3 refined source-based geographic interpretation",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "solid_space",
+    "name_ko": "SOLiD Space",
+    "osm_ids": [
+      "477387897"
+    ],
+    "local_xy": [
+      2294.1355000000003,
+      547.409
+    ],
+    "bounds_xy": [
+      2277.753,
+      511.121,
+      2310.518,
+      583.697
+    ],
+    "extent_xy": [
+      32.76499999999987,
+      72.57600000000002
+    ],
+    "ground_z": 37.190486907958984,
+    "parts": [
+      {
+        "osm_id": "477387897",
+        "name": "쏠리드스페이스 | OSM 477387897",
+        "height_m": 53.0,
+        "height_source": "osm_height",
+        "min_geometry_z": 37.190486907958984,
+        "max_geometry_z": 90.19049072265625,
+        "levels": 10
+      }
+    ],
+    "source_urls": [
+      "https://www.haeahn.com/ko/project/detail.do?prjctSeq=633",
+      "https://www.openstreetmap.org/way/477387897"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "status": "v3 refined source-based geographic interpretation",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup"
+  },
+  {
+    "key": "culture_valley",
+    "name_ko": "알파돔시티 컬처밸리",
+    "osm_ids": [
+      "1468711684"
+    ],
+    "local_xy": [
+      2317.0065000000004,
+      -82.67
+    ],
+    "bounds_xy": [
+      2263.55,
+      -153.827,
+      2370.463,
+      -11.513
+    ],
+    "extent_xy": [
+      106.91300000000001,
+      142.314
+    ],
+    "ground_z": 40.76209831237793,
+    "parts": [
+      {
+        "osm_id": "1468711684",
+        "name": "Culture Valley | elevated mapped 3F circulation 1468711684",
+        "height_m": 13.200000000000003,
+        "height_source": "inferred 3F circulation section from architect source; no meter-height survey",
+        "min_geometry_z": 49.6620979309082,
+        "max_geometry_z": 50.362098693847656,
+        "levels": 3
+      }
+    ],
+    "source_urls": [
+      "https://kiramonthly.com/2073",
+      "https://www.openstreetmap.org/way/1468711684"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "status": "v3 refined source-based geographic interpretation",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup",
+    "height_confidence": "Architect3F circulation supported; deck and glass-roof section inferred"
+  },
+  {
+    "key": "walden_hills",
+    "name_ko": "산운마을2단지 월든힐스",
+    "osm_ids": [
+      "1303210626",
+      "1303210627",
+      "1303210628",
+      "1303210630",
+      "1303210631",
+      "1303210632",
+      "1303210633",
+      "1303210634",
+      "1303210635"
+    ],
+    "local_xy": [
+      -1751.565,
+      -138.571
+    ],
+    "bounds_xy": [
+      -1881.677,
+      -209.11,
+      -1621.453,
+      -68.032
+    ],
+    "extent_xy": [
+      260.22399999999993,
+      141.07800000000003
+    ],
+    "ground_z": 98.91700744628906,
+    "parts": [
+      {
+        "osm_id": "1303210626",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210626",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 107.50520324707031,
+        "max_geometry_z": 119.50520324707031,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210627",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210627",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 107.49888610839844,
+        "max_geometry_z": 119.49888610839844,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210628",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210628",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 115.29171752929688,
+        "max_geometry_z": 127.29171752929688,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210630",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210630",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 107.27328491210938,
+        "max_geometry_z": 119.27328491210938,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210631",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210631",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 105.41154479980469,
+        "max_geometry_z": 117.41154479980469,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210632",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210632",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 98.91700744628906,
+        "max_geometry_z": 110.91700744628906,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210633",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210633",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 100.87770080566406,
+        "max_geometry_z": 112.87770080566406,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210634",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210634",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 100.62094116210938,
+        "max_geometry_z": 112.62094116210938,
+        "levels": 4
+      },
+      {
+        "osm_id": "1303210635",
+        "name": "Worlden Hills Complex2 / Pangyo Housing | 1303210635",
+        "height_m": 12.0,
+        "height_source": "inferred_low_rise_3_to_4F",
+        "min_geometry_z": 99.49839782714844,
+        "max_geometry_z": 111.49839782714844,
+        "levels": 4
+      }
+    ],
+    "source_urls": [
+      "https://helinco.fi/en/urban-living/pan-gyo-housing",
+      "https://markmack.com/pangyo",
+      "https://www.pritzkerprize.com/sites/default/files/2024-02/Pritzker%20Prize%20Media%20Kit%202024.pdf",
+      "https://www.openstreetmap.org/way/1303210626",
+      "https://www.openstreetmap.org/way/1303210627",
+      "https://www.openstreetmap.org/way/1303210628",
+      "https://www.openstreetmap.org/way/1303210630",
+      "https://www.openstreetmap.org/way/1303210631",
+      "https://www.openstreetmap.org/way/1303210632",
+      "https://www.openstreetmap.org/way/1303210633",
+      "https://www.openstreetmap.org/way/1303210634",
+      "https://www.openstreetmap.org/way/1303210635"
+    ],
+    "confidence": "Mapped OSM outline; meter heights and facade details not surveyed.",
+    "status": "v3 refined source-based geographic interpretation",
+    "coordinate_system": "Local EPSG32652, origin330487.915042654,4140413.2150188717, metres, Xeast/Ynorth/Zup",
+    "height_confidence": "Explicit12m/4F low-rise estimate, not mapped meter height; only complex2 footprints modeled"
+  },
+  {
+    "key": "alphadom_city",
+    "name_ko": "알파돔시티",
+    "feature_type": "multi_block_development",
+    "osm_ids": [
+      "1087134310",
+      "1087134311",
+      "1306729813",
+      "1468711684",
+      "437195296",
+      "437195297",
+      "437195298",
+      "437195299",
+      "454615762",
+      "454615763",
+      "454615764",
+      "454615765",
+      "454615766",
+      "454615767",
+      "454615768",
+      "454681183",
+      "454681184",
+      "454681185",
+      "454681186",
+      "454681187",
+      "659687063",
+      "659687065"
+    ],
+    "group_member_keys": [
+      "kakao_agit",
+      "techone",
+      "alphadom_tower",
+      "greits_pangyo",
+      "culture_valley",
+      "alpharium_residential",
+      "gravity_josun",
+      "hyundai_pangyo",
+      "alpharium_offices"
+    ],
+    "local_xy": [
+      2194.9675,
+      -154.7935
+    ],
+    "ground_z": 36.46759796142578,
+    "bounds_xy": [
+      1937.622,
+      -383.034,
+      2452.313,
+      73.447
+    ],
+    "extent_xy": [
+      514.691,
+      456.481
+    ],
+    "position_confidence": "Presentation bounds of mapped member buildings, not an official georeferenced district boundary or centroid.",
+    "status": "v3 multi-block development grouping; use individual records for modeled building details.",
+    "source_urls": [
+      "https://www.shalphareit.com/kr/sub/portfolio/assets_detail.php?idx=52",
+      "https://www.newswire.co.kr/newsRead.php?no=619029"
+    ],
+    "boundary_is_official": false
+  }
+]

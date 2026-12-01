@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#132521"><title>판교 커피챗 지도</title><meta name="description" content="판교 카페를 찾아보고 커피챗 장소를 고르는 공개 3D 지도. 카페·길찾기는 누구나, 동네 메모·공유 일정은 로그인 후 이용."><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="cute-ui.css"><link rel="stylesheet" href="places.css"><link rel="stylesheet" href="community.css"><link rel="stylesheet" href="phone.css"><link rel="stylesheet" href="android-ui.css"><link rel="stylesheet" href="shared-plans.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="loading-screen.css"><link rel="stylesheet" href="current-location.css"><link rel="stylesheet" href="quick-slots.css"><link rel="stylesheet" href="memo-reader.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script><link rel="stylesheet" href="world-switch.css"><link rel="stylesheet" href="cafe-presence.css"></head>
+<body><nav class="world-switch" aria-label="지도와 커피광장 이동"><a data-world="map" aria-current="page" href="/city/">3D 지도</a><a data-world="pangyo-east" href="/city/interior/?region=pangyo-east&amp;entry=map">동판교</a><a data-world="pangyo-west" href="/city/interior/?region=pangyo-west&amp;entry=map">서판교</a></nav>
+<main id="viewer" aria-label="판교 3D 도시 탐방"></main>
+<div id="load" role="dialog" aria-modal="true" aria-labelledby="loadTitle" aria-describedby="loadText" tabindex="-1" data-state="loading" data-mode="indeterminate">
+  <section class="load-panel">
+    <div class="load-mark"><svg viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 20h23v10a9 9 0 0 1-9 9h-5a9 9 0 0 1-9-9Z"/><path d="M33 22h3a5 5 0 1 1 0 10h-3M8 43h29M20 15c4-4-4-6 0-11m7 11c4-4-4-6 0-11"/></svg></div>
+    <h1 id="loadTitle">판교 커피챗 지도</h1>
+    <div class="load-progress-area">
+      <h2 id="loadErrorTitle" hidden>도시를 열지 못했어요</h2>
+      <div id="loadProgress" class="progress" role="progressbar" aria-label="도시 준비 상태" aria-valuetext="도시를 준비하고 있어요."><span id="loadBar"></span></div>
+      <p id="loadText" role="status" aria-live="polite" aria-atomic="true">도시를 준비하고 있어요.</p>
+      <p id="loadCount" hidden></p>
+      <small id="loadHint">첫 방문에는 모델을 내려받는 시간이 필요해요.</small><nav class="load-world-links" aria-label="기다리지 않고 광장으로 이동"><a href="/city/interior/?region=pangyo-east&amp;entry=map">동판교 광장</a><a href="/city/interior/?region=pangyo-west&amp;entry=map">서판교 광장</a></nav>
+      <div id="loadActions" hidden><button id="loadRetry" type="button">새로고침</button><button id="loadFallback" type="button">카페·동네 정보 먼저 보기</button></div>
+    </div>
+  </section>
+  <small id="loadAttribution">판교 커피챗 · 전체 3D 지도</small>
+</div>
+<header><a class="brand" href="#" aria-label="전체 판교 보기"><span class="brand-icon"><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h13v8a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5Z"/><path d="M19 9h2a3 3 0 1 1 0 6h-2M5 24h17M10 3v2m5-2v2"/></svg></span><div><strong>판교</strong><span class="brand-en">COFFEE CHAT MAP</span></div></a><div class="header-right"><div class="view-tools glass-view-tools" role="toolbar" aria-label="지도 탐방 모드"><div class="view-mode-group" role="group" aria-label="탐방 모드"><button id="orbitBtn" class="selected" aria-pressed="true">둘러보기</button><button id="flyBtn" aria-pressed="false">자유 비행</button></div></div><button id="infoBtn" title="모델 안내" aria-label="모델 안내">ⓘ</button></div></header>
+
+<div id="currentLocationControls">
+  <button id="currentLocationBtn" type="button" aria-describedby="currentLocationPrivacy" aria-pressed="false" disabled>
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+    <span class="current-location-label"><span>현재 위치</span><small aria-hidden="true">기기에서만 사용</small></span>
+  </button>
+  <span id="currentLocationPrivacy">누르면 브라우저에 위치 권한을 요청합니다. 한 번 확인한 좌표는 이 기기에서만 지도 표시에 사용하며 서버에 보내거나 저장·추적하지 않습니다.</span>
+  <div id="currentLocationFeedback" hidden>
+    <p id="currentLocationStatus" role="status" aria-live="polite" aria-atomic="true"></p>
+    <button id="clearCurrentLocation" type="button" aria-label="현재 위치 지우기" title="현재 위치 지우기">×</button>
+  </div>
+</div>
+<div id="quickViewSlots" role="group" aria-label="빠른 이동">
+  <button type="button" data-quick-view="station" aria-label="판교역 주변으로 이동" aria-pressed="false" disabled><svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="2.5" width="11" height="12" rx="3"/><path d="M5 8h10M7 17l1.5-2.5M13 17l-1.5-2.5M8 5h4"/><path d="M7.5 11.5h.01M12.5 11.5h.01" stroke-width="2.5"/></svg><span>판교역</span></button>
+  <button type="button" data-quick-view="avenue" aria-label="아브뉴프랑으로 이동" aria-pressed="false" disabled>아브뉴프랑</button>
+  <button type="button" data-quick-view="sanun" aria-label="산운마을 13단지로 이동" aria-pressed="false" disabled>산운13</button>
+</div>
+<div id="currentLocationMarker" aria-hidden="true" hidden><span>확인한 위치 · 추정</span></div>
+<aside id="places" class="panel"><div class="panel-top"><button id="collapse" aria-label="장소 목록 접기" aria-expanded="true">−</button></div><div class="place-tabs" role="tablist" aria-label="탐방 목록"><button id="sampleTab" role="tab" aria-selected="true" aria-controls="sampleList">카페 찾기</button><button id="cityTab" role="tab" aria-selected="false" aria-controls="cityList">도시 둘러보기</button></div><label class="place-search"><span>⌕</span><input id="placeSearch" placeholder="장소 검색" aria-label="탐방할 장소 검색" autocomplete="off"></label><div id="cafeFilters" class="cafe-filters"><label><span class="sr-only">카페 동네</span><select id="cafeArea"><option value="">모든 동네</option></select></label><label><span class="sr-only">카페 브랜드</span><select id="cafeBrand"><option value="">모든 브랜드</option></select></label><button id="clearCafeCluster" class="hidden" type="button">주변 필터 해제 ×</button></div><div id="cafeDisplay" class="cafe-display"><div role="group" aria-label="카페 표시 방식"><button id="cafeFeed" aria-pressed="true">피드</button><button id="cafeCompact" aria-pressed="false">목록</button></div></div><div id="cityList" class="place-list" role="tabpanel" aria-label="랜드마크로 이동">
+<button class="place active" data-view="overview"><span class="place-num">01</span><span><strong>판교 전체</strong></span><span class="arrow">↗</span></button>
+<button class="place" data-view="sanun"><span class="place-num">02</span><span><strong>산운마을 13단지</strong></span><span class="arrow">↗</span></button>
+<button class="place" data-view="station"><span class="place-num">03</span><span><strong>판교역 주변</strong></span><span class="arrow">↗</span></button>
+<button class="place" data-view="hyundai"><span class="place-num">04</span><span><strong>현대백화점 판교점</strong></span><span class="arrow">↗</span></button>
+<button class="place" data-view="avenue"><span class="place-num">05</span><span><strong>아브뉴프랑</strong></span><span class="arrow">↗</span></button>
+<button class="place" data-view="alpharium"><span class="place-num">06</span><span><strong>알파리움</strong></span><span class="arrow">↗</span></button>
+</div><p id="sampleStatus" role="status" tabindex="-1">불러오는 중…</p><button id="retryCafeCatalog" type="button" hidden>카페 목록 다시 불러오기</button><div id="sampleList" class="sample-list" role="tabpanel" aria-label="판교 카페 목록"><p id="sampleEmpty" class="hidden">검색 결과 없음</p></div><details id="cafeCoverage" class="cafe-coverage"><summary>목록·이미지 기준</summary><p id="cafeCoverageText"></p><p>컵 아이콘·로고는 매장 사진이 아닙니다.</p><a id="cafeDatasetLink" target="_blank" rel="noopener noreferrer">목록과 출처 보기 ↗</a><br><a href="cafes/README.txt" target="_blank" rel="noopener noreferrer">길찾기 안내 ↗</a></details></aside>
+<div class="view-tools glass-view-utilities" role="toolbar" aria-label="지도 시점"><div class="view-utility-group" role="group" aria-label="지도 시점"><button id="topBtn" title="현재 위치 위에서 보기">평면</button><button id="resetBtn" title="전체 보기로 돌아가기" aria-label="전체 보기">⌂</button></div></div>
+<div class="right-tools"><button id="zoomIn" title="확대" aria-label="확대">+</button><button id="zoomOut" title="축소" aria-label="축소">−</button><button id="labelsBtn" class="enabled" title="장소 이름 표시" aria-label="장소 이름 표시" aria-pressed="true">가</button><button id="layersBtn" title="표시할 항목" aria-label="표시할 항목" aria-expanded="false">▧</button><button id="fullscreen" title="전체 화면" aria-label="전체 화면">⛶</button></div>
+<div id="layerPanel" class="panel hidden"><strong>표시할 항목</strong><label><input type="checkbox" data-layer="buildings" checked> 건물</label><label><input type="checkbox" data-layer="roads" checked> 도로 · 다리</label><label><input type="checkbox" data-layer="water" checked> 하천</label><label><input type="checkbox" data-layer="trees" checked> 수목</label><label><input type="checkbox" id="autoRotate"> 천천히 회전</label></div>
+<div id="detailStatus" class="hidden" role="status"></div>
+<div id="labels" aria-hidden="true"></div><div id="poiPins" aria-label="카페의 지도상 대표 위치"></div>
+<div id="flyPad" class="hidden" aria-label="비행 이동"><div><button data-key="ControlLeft" aria-label="아래로, Ctrl 또는 Q">↓</button><button data-key="KeyW" aria-label="앞으로">▲</button><button data-key="ShiftLeft" aria-label="위로, Shift 또는 Space 또는 E">↑</button></div><div><button data-key="KeyA" aria-label="왼쪽으로">◀</button><button data-key="KeyS" aria-label="뒤로">▼</button><button data-key="KeyD" aria-label="오른쪽으로">▶</button></div></div>
+<div class="location-chip panel"><span class="live-dot"></span><div><strong id="locationTitle">판교 전체</strong><small id="locationSubtitle"></small></div><button id="closeViewBtn" class="hidden" title="랜드마크를 가까이 보기">세부 ↗</button><a id="placeSource" class="hidden" target="_blank" rel="noreferrer" aria-label="선택한 장소의 확인 출처">출처 ↗</a><span id="altitude">—</span></div>
+<div class="compass" aria-label="북쪽 방향"><span id="northArrow">↑</span><b>N</b></div>
+<footer><div id="help"><span>드래그 <b>회전</b></span><span>우클릭 드래그 <b>이동</b></span><span>스크롤 <b>확대·축소</b></span></div><div class="credits"><span>외관·높이 일부 추정</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap</a><a href="map-data/index.html">지도 데이터</a><button id="sourceBtn">출처 · 정확도</button></div></footer>
+<dialog id="infoDialog"><button class="close" id="closeDialog" aria-label="안내 닫기">×</button><h2>모델 정보</h2><p>판교 9.7 × 6.5 km · 건물·부분 건물 6,818개.</p><p>외관·일부 높이·도로 폭은 추정입니다.</p><p>Copernicus 30m급 지형 근사 · 수직 과장 없음.</p><p>측량·길찾기·안전 판단용이 아닙니다.</p><h3>출처</h3><p>지도: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors, ODbL 1.0</a>.</p><p class="source-small">produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.</p><div class="source-links"><a href="assets-v3/model-notes.txt">모델 상세</a><a href="map-data/index.html">지도 데이터 다운로드</a></div><p class="source-small">글꼴: <a href="fonts/OFL-Jua.txt" target="_blank">주아체 · SIL Open Font License 1.1</a></p></dialog>
+<aside id="placeDetail" class="panel hidden" role="dialog" aria-modal="false" aria-labelledby="detailName">
+<button id="closePlace" class="close" aria-label="카페 정보 닫기">×</button><span id="detailCategory" class="eyebrow"></span><h2 id="detailName" tabindex="-1"></h2>
+<figure class="detail-image"><div id="detailPhotoFrame" class="detail-photo-frame"><img id="detailPhoto" alt=""><span id="detailImageBadge"></span></div><figcaption id="detailPhotoCaption"></figcaption></figure><p id="detailHistorical" class="photo-historical" hidden></p><p id="detailUsage" class="photo-usage" hidden></p><a id="detailPhotoSource" class="photo-source" target="_blank" rel="noreferrer"></a><a id="detailPhotoOriginal" class="photo-source hidden" target="_blank" rel="noreferrer"></a>
+<div class="address-box"><span>주소</span><p id="detailAddress"></p><small id="detailPositionNote" hidden></small></div>
+<button id="focusPlace" disabled>3D 위치로 이동 ↗</button><p id="placeNavigationStatus" role="status"></p>
+<section class="cafe-directions"><a id="kakaoDirections" class="cafe-route-primary" target="_blank" rel="noopener noreferrer">카카오맵 길찾기 ↗</a></section><p id="detailFreshness" class="detail-note"></p></aside>
+<div id="graphicsFallback" class="hidden" role="status">3D를 열지 못해 카페 정보·외부 길찾기를 표시해요.</div>
+<div id="toast" role="status"></div><script type="module" src="loading-screen.js"></script><script type="module" src="app.js"></script><script type="module" src="community.js"></script><script type="module" src="phone.js"></script>
+</body></html>

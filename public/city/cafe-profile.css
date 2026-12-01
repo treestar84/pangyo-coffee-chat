@@ -1,0 +1,46 @@
+/* Shared by the map phone and the avatar settings. No world or composer styles. */
+.cafe-profile-dialog {
+  box-sizing: border-box; width: min(460px, calc(100vw - 24px)); max-width: calc(100vw - 24px);
+  max-height: min(760px, calc(100dvh - 32px)); margin: auto; padding: 22px;
+  overflow: auto; overscroll-behavior: contain; border: 1px solid #c8ccbd; border-radius: 20px;
+  background: #faf7ef; color: #203d34; box-shadow: 0 16px 54px #192d2133;
+  font: 14px/1.55 -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+}
+.cafe-profile-dialog::backdrop { background: #192d2170; }
+.cafe-profile-dialog *, .cafe-profile-dialog *::before, .cafe-profile-dialog *::after { box-sizing: border-box; }
+.cafe-profile-dialog [hidden] { display: none !important; }
+.cafe-profile-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.cafe-profile-heading h2 { margin: 0; color: #203d34; font-size: 20px; line-height: 1.35; }
+.cafe-profile-dialog button, .cafe-profile-dialog .cafe-profile-signin {
+  min-width: 44px; min-height: 44px; padding: 10px 13px; border: 1px solid #c8ccbd; border-radius: 12px;
+  background: #fffdf7; color: #203d34; font: inherit; font-weight: 600; cursor: pointer;
+  white-space: normal; overflow-wrap: anywhere; text-align: center; text-decoration: none;
+}
+.cafe-profile-dialog button:disabled { cursor: default; opacity: .55; }
+.cafe-profile-dialog button:focus-visible, .cafe-profile-signin:focus-visible, .cafe-profile-entry:focus-visible {
+  outline: 3px solid #49674b; outline-offset: 3px;
+}
+.cafe-profile-dialog .cafe-profile-close { flex: 0 0 auto; padding: 8px 12px; }
+.cafe-profile-note, .cafe-profile-nickname { margin: 10px 0; color: #596457; font-size: 12px; line-height: 1.6; overflow-wrap: anywhere; }
+.cafe-profile-nickname { font-weight: 600; }
+.cafe-profile-field { min-width: 0; margin: 18px 0 0; padding: 0; border: 0; }
+.cafe-profile-field legend { margin: 0 0 8px; padding: 0; font-weight: 700; }
+.cafe-profile-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.cafe-profile-dialog .cafe-profile-keyword { min-height: 44px; padding: 10px 6px; font-size: 13px; }
+.cafe-profile-dialog .cafe-profile-keyword[aria-pressed="true"] { border: 2px solid #49674b; background: #dfe7d8; color: #1b3c2e; padding: 9px 5px; }
+.cafe-profile-keyword[aria-pressed="true"]::before { content: '✓ '; }
+.cafe-profile-count { margin: 8px 0 0; color: #596457; font-size: 12px; }
+.cafe-profile-status { min-height: 22px; margin: 10px 0; color: #3e553f; font-size: 13px; overflow-wrap: anywhere; }
+.cafe-profile-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+.cafe-profile-dialog .cafe-profile-save { background: #244b3e; border-color: #244b3e; color: #fffdf7; }
+.cafe-profile-signin, .cafe-profile-retry { display: block; width: 100%; }
+.cafe-profile-clear-note { margin-bottom: 0; }
+.cafe-profile-entry { min-height: 44px; }
+@media (max-width: 350px) {
+  .cafe-profile-dialog { padding: 16px; }
+  .cafe-profile-choices { gap: 6px; }
+  .cafe-profile-actions { grid-template-columns: 1fr; }
+}
+@media (forced-colors: active) {
+  .cafe-profile-dialog .cafe-profile-keyword[aria-pressed="true"] { outline: 2px solid Highlight; }
+}

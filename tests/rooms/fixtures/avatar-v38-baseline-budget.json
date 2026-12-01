@@ -1,0 +1,1252 @@
+{
+  "baseline": "bb9f98f3868b729bf159570cdc8daf48034b6954",
+  "sourceGzipBytes": 10701,
+  "sourceRawBytes": 30849,
+  "geometryBufferBytes": 24136,
+  "instanceAllocatedBytes": 780672,
+  "instanceCapacity": 10272,
+  "materials": 1,
+  "textures": 0,
+  "scenarios": {
+    "bold-city/low/idle": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/sit": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/wave": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/jump": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/nod": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/clap": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/dance": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/low/coffee": [
+      9616,
+      5,
+      40
+    ],
+    "bold-city/medium/idle": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/sit": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/wave": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/jump": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/nod": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/clap": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/dance": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/medium/coffee": [
+      9616,
+      5,
+      40
+    ],
+    "bold-city/high/idle": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/sit": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/wave": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/jump": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/nod": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/clap": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/dance": [
+      9212,
+      2,
+      37
+    ],
+    "bold-city/high/coffee": [
+      9616,
+      5,
+      40
+    ],
+    "twin-beat/low/idle": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/sit": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/wave": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/jump": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/nod": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/clap": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/dance": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/low/coffee": [
+      11344,
+      5,
+      47
+    ],
+    "twin-beat/medium/idle": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/sit": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/wave": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/jump": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/nod": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/clap": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/dance": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/medium/coffee": [
+      11344,
+      5,
+      47
+    ],
+    "twin-beat/high/idle": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/sit": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/wave": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/jump": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/nod": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/clap": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/dance": [
+      10940,
+      3,
+      44
+    ],
+    "twin-beat/high/coffee": [
+      11344,
+      5,
+      47
+    ],
+    "school-day/low/idle": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/sit": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/wave": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/jump": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/nod": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/clap": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/dance": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/low/coffee": [
+      12136,
+      5,
+      50
+    ],
+    "school-day/medium/idle": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/sit": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/wave": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/jump": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/nod": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/clap": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/dance": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/medium/coffee": [
+      12136,
+      5,
+      50
+    ],
+    "school-day/high/idle": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/sit": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/wave": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/jump": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/nod": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/clap": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/dance": [
+      11732,
+      2,
+      47
+    ],
+    "school-day/high/coffee": [
+      12136,
+      5,
+      50
+    ],
+    "power-fit/low/idle": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/sit": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/wave": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/jump": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/nod": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/clap": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/dance": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/low/coffee": [
+      10372,
+      5,
+      43
+    ],
+    "power-fit/medium/idle": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/sit": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/wave": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/jump": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/nod": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/clap": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/dance": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/medium/coffee": [
+      10372,
+      5,
+      43
+    ],
+    "power-fit/high/idle": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/sit": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/wave": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/jump": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/nod": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/clap": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/dance": [
+      9968,
+      2,
+      40
+    ],
+    "power-fit/high/coffee": [
+      10372,
+      5,
+      43
+    ],
+    "tech-worker/low/idle": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/sit": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/wave": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/jump": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/nod": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/clap": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/dance": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/low/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "tech-worker/medium/idle": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/sit": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/wave": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/jump": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/nod": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/clap": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/dance": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/medium/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "tech-worker/high/idle": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/sit": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/wave": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/jump": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/nod": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/clap": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/dance": [
+      10904,
+      3,
+      44
+    ],
+    "tech-worker/high/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "campus-professor/low/idle": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/sit": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/wave": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/jump": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/nod": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/clap": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/dance": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/low/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "campus-professor/medium/idle": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/sit": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/wave": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/jump": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/nod": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/clap": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/dance": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/medium/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "campus-professor/high/idle": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/sit": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/wave": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/jump": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/nod": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/clap": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/dance": [
+      10904,
+      3,
+      44
+    ],
+    "campus-professor/high/coffee": [
+      11308,
+      5,
+      47
+    ],
+    "classic-gentleman/low/idle": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/sit": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/wave": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/jump": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/nod": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/clap": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/dance": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/low/coffee": [
+      11812,
+      5,
+      49
+    ],
+    "classic-gentleman/medium/idle": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/sit": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/wave": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/jump": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/nod": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/clap": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/dance": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/medium/coffee": [
+      11812,
+      5,
+      49
+    ],
+    "classic-gentleman/high/idle": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/sit": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/wave": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/jump": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/nod": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/clap": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/dance": [
+      11408,
+      3,
+      46
+    ],
+    "classic-gentleman/high/coffee": [
+      11812,
+      5,
+      49
+    ],
+    "mixed200/low/idle": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/sit": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/wave": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/jump": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/nod": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/clap": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/dance": [
+      389764,
+      4,
+      6675
+    ],
+    "mixed200/low/coffee": [
+      392996,
+      6,
+      6699
+    ],
+    "mixed200/medium/idle": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/sit": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/wave": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/jump": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/nod": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/clap": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/dance": [
+      499636,
+      4,
+      6800
+    ],
+    "mixed200/medium/coffee": [
+      507716,
+      6,
+      6860
+    ],
+    "mixed200/high/idle": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/sit": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/wave": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/jump": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/nod": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/clap": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/dance": [
+      607780,
+      4,
+      6917
+    ],
+    "mixed200/high/coffee": [
+      620708,
+      6,
+      7013
+    ],
+    "bold-city/forced-low/idle": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/sit": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/wave": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/jump": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/nod": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/clap": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/dance": [
+      1248,
+      1,
+      26
+    ],
+    "bold-city/forced-low/coffee": [
+      1248,
+      1,
+      26
+    ],
+    "twin-beat/forced-low/idle": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/sit": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/wave": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/jump": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/nod": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/clap": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/dance": [
+      1632,
+      1,
+      34
+    ],
+    "twin-beat/forced-low/coffee": [
+      1632,
+      1,
+      34
+    ],
+    "school-day/forced-low/idle": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/sit": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/wave": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/jump": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/nod": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/clap": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/dance": [
+      1680,
+      1,
+      35
+    ],
+    "school-day/forced-low/coffee": [
+      1680,
+      1,
+      35
+    ],
+    "power-fit/forced-low/idle": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/sit": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/wave": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/jump": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/nod": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/clap": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/dance": [
+      1488,
+      1,
+      31
+    ],
+    "power-fit/forced-low/coffee": [
+      1488,
+      1,
+      31
+    ],
+    "tech-worker/forced-low/idle": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/sit": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/wave": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/jump": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/nod": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/clap": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/dance": [
+      1632,
+      1,
+      34
+    ],
+    "tech-worker/forced-low/coffee": [
+      1632,
+      1,
+      34
+    ],
+    "campus-professor/forced-low/idle": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/sit": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/wave": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/jump": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/nod": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/clap": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/dance": [
+      1776,
+      1,
+      37
+    ],
+    "campus-professor/forced-low/coffee": [
+      1776,
+      1,
+      37
+    ],
+    "classic-gentleman/forced-low/idle": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/sit": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/wave": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/jump": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/nod": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/clap": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/dance": [
+      1632,
+      1,
+      34
+    ],
+    "classic-gentleman/forced-low/coffee": [
+      1632,
+      1,
+      34
+    ]
+  }
+}

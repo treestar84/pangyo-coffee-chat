@@ -1,0 +1,59 @@
+/* Three familiar destinations, in the same matte-paper map control language. */
+#quickViewSlots {
+  position: fixed; top: 84px; left: calc(var(--map-gutter, 26px) + 122px);
+  z-index: 6; display: flex; align-items: center; gap: 4px;
+  width: max-content; max-width: calc(100vw - 28px);
+  font-family: var(--round, sans-serif);
+}
+#quickViewSlots button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  box-sizing: border-box; min-width: 44px; height: 44px; min-height: 44px;
+  margin: 0; padding: 0 11px; border: 1px solid var(--atlas-edge, #c8ccbd);
+  border-radius: 8px; background: var(--atlas-surface, #faf7ef);
+  color: var(--atlas-ink, #203d34); box-shadow: var(--atlas-shadow);
+  font: 600 12px/1 var(--round, sans-serif); white-space: nowrap;
+  touch-action: manipulation; cursor: pointer;
+}
+#quickViewSlots button svg { width: 17px; height: 17px; flex: 0 0 17px; }
+#quickViewSlots button:not(:disabled):hover { background: #e5e9dd; }
+#quickViewSlots button:not(:disabled):active,
+#quickViewSlots button[aria-pressed="true"] {
+  background: #dfe7d8; border-color: #53654f; color: #203d34;
+}
+#quickViewSlots button[aria-pressed="true"] { box-shadow: inset 0 -2px 0 #244b3e; }
+#quickViewSlots button:disabled { cursor: not-allowed; color: #737c71; }
+#quickViewSlots button:focus-visible { outline: 3px solid #a15d3f; outline-offset: 3px; }
+body.graphics-fallback #quickViewSlots { display: none!important; }
+@media (max-width: 740px) {
+  #quickViewSlots { top: auto; bottom: 129px; left: var(--map-gutter, 14px); }
+  /* Reserve one 44px control row and a 12px gap above the existing phone peek. */
+  body:not(.graphics-fallback) .location-chip,
+  body:not(.graphics-fallback):has(#places.collapsed) .location-chip { bottom: 185px; }
+  body.android-ui.pocket-ui:not(.phone-open):not(.graphics-fallback) .memo-launcher { bottom: 267px; }
+  body.phone-open #quickViewSlots { visibility: hidden!important; }
+}
+@media (max-height: 540px) and (min-width: 600px) {
+  /* Landscape has a wide, unused lane alongside the current-location button. */
+  #quickViewSlots { top: 65px; bottom: auto; left: calc(var(--map-gutter, 26px) + 122px); }
+  body:not(.graphics-fallback) .location-chip,
+  body:not(.graphics-fallback):has(#places.collapsed) .location-chip { bottom: 63px; }
+  body.android-ui.pocket-ui:not(.phone-open):not(.graphics-fallback) .memo-launcher { bottom: 126px; }
+  body.phone-open #quickViewSlots { visibility: hidden!important; }
+}
+@media (max-height: 400px) and (min-width: 600px) {
+  body:not(.graphics-fallback) .location-chip,
+  body:not(.graphics-fallback):has(#places.collapsed) .location-chip { bottom: 44px; }
+  body.android-ui.pocket-ui:not(.phone-open):not(.graphics-fallback) .memo-launcher { bottom: 127px; }
+}
+@media (forced-colors: active) {
+  #quickViewSlots button { background: ButtonFace; color: ButtonText; border-color: ButtonText; }
+  #quickViewSlots button[aria-pressed="true"] { border-color: Highlight; outline: 2px solid Highlight; outline-offset: -3px; }
+  #quickViewSlots button:disabled { color: GrayText; border-color: GrayText; }
+  #quickViewSlots button:focus-visible { outline-color: Highlight; }
+}
+@media (max-width: 599px) and (max-height: 640px) {
+  /* In short portrait flight mode, keep movement and memo targets separate.
+     The selected quick slot still identifies the destination. */
+  body:not(.graphics-fallback):has(#flyPad:not(.hidden)) .location-chip { visibility: hidden; }
+  body.android-ui.pocket-ui:not(.phone-open):not(.graphics-fallback):has(#flyPad:not(.hidden)) .memo-launcher { bottom: 185px; }
+}

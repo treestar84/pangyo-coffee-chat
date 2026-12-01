@@ -1,0 +1,1159 @@
+{
+  "crs": "EPSG:32652",
+  "data": [
+    {
+      "bytes": 3768,
+      "file": "README.md",
+      "sha256": "b113d33a9b2127e5bf9213e39dae438036a60435ac6f0a32fb43bebab5c77736"
+    },
+    {
+      "bytes": 293,
+      "file": "copernicus-crop-grid.json",
+      "sha256": "995b0ffa520add6f5562f51d395ff6661b8d003fcac1ef71fa7eb339d34aa461"
+    },
+    {
+      "bytes": 336726,
+      "file": "copernicus-crop-original.tif",
+      "sha256": "1644f62181a223483a3329656cc1e6e89c9162e369e89c6e34924e53ad170e61"
+    },
+    {
+      "bytes": 360634,
+      "file": "copernicus-surface-local.npz",
+      "sha256": "fdd6d9019edffd78cf4a997e4bf1ebe0d91d23450c0fa284bedd7cf75dd781a3"
+    },
+    {
+      "bytes": 636845,
+      "file": "display-buildings.json.gz",
+      "sha256": "1ad728371213b65758efaee659b8952e1946c734eba7f113fa3a2e0a4f21d9dc"
+    },
+    {
+      "bytes": 5838,
+      "file": "display-landmark-registry.json.gz",
+      "sha256": "787f0dc195fd99cb6ce317cde920906d5073afd0e4a70cbcc1e0dc09e7e06858"
+    },
+    {
+      "bytes": 4080,
+      "file": "display-landmarks.json.gz",
+      "sha256": "9e717765bf609bb2a286205916412bfd7aa4b01e9e7937cf258d4ca6dbf380a8"
+    },
+    {
+      "bytes": 438,
+      "file": "object-export-summary.json",
+      "sha256": "1ac406ec3d7d5f85a0d2a4eedc39c0fd220aa2a8df5a5f979212713d7a708c7a"
+    },
+    {
+      "bytes": 3502220,
+      "file": "objects-land-01.jsonl.gz",
+      "sha256": "05f7495ea398992419df577ee4a1efadbfc01d8a084b2d706bcd651750dbd248"
+    },
+    {
+      "bytes": 11095551,
+      "file": "objects-roads-01.jsonl.gz",
+      "sha256": "8b556b0a43aa3f28d44d65d435b8b4132aed02cd97c5e8c2f06d3355d04a774b"
+    },
+    {
+      "bytes": 2245494,
+      "file": "objects-roads-02.jsonl.gz",
+      "sha256": "87bfc8d43470bfada4c1f33f52ec3a0e4933147240180e8ca30428d1b54b9fb8"
+    },
+    {
+      "bytes": 3758899,
+      "file": "objects-structures-01.jsonl.gz",
+      "sha256": "40cc0bc1e68e5856fd85c08fb1736b9da5364ac0a56857208a205e58c65542c9"
+    },
+    {
+      "bytes": 3731746,
+      "file": "objects-structures-02.jsonl.gz",
+      "sha256": "e86dc97bd5b7d3b32c9ca8afd74478857b04e597dc6669fd2fd8e815266c82f3"
+    },
+    {
+      "bytes": 2508642,
+      "file": "objects-structures-03.jsonl.gz",
+      "sha256": "22d784a3566ecde76344fbb1b7f48473a2c9ae740cf9e16b9e5aa7e62d05d585"
+    },
+    {
+      "bytes": 4148841,
+      "file": "objects-structures-04.jsonl.gz",
+      "sha256": "6a229405ee84c4eeb73015f027fb0822bc9d8b58542f5f9da5aea3cd9da6f703"
+    },
+    {
+      "bytes": 3770824,
+      "file": "objects-structures-05.jsonl.gz",
+      "sha256": "b4fe6a9fc0dac3851feed46b6e1ba639e9c6f584822680b628d458b91709b9b8"
+    },
+    {
+      "bytes": 3747587,
+      "file": "objects-structures-06.jsonl.gz",
+      "sha256": "2a22725fb189a29dcbd4119c003d8ac2b4f13487f532677f4057e9553aaf66c7"
+    },
+    {
+      "bytes": 3291061,
+      "file": "objects-structures-07.jsonl.gz",
+      "sha256": "fb9a3c74627c6cd87e91859547fc12d0ca74fe9ec66cae3250a204d746f07ae9"
+    },
+    {
+      "bytes": 2789597,
+      "file": "objects-structures-08.jsonl.gz",
+      "sha256": "2453010927e8f05eb7ec952be29cb817a0b13d9c4eb3de66d83abc839407b8d7"
+    },
+    {
+      "bytes": 1316685,
+      "file": "objects-structures-09.jsonl.gz",
+      "sha256": "20cc77eda3f1c8a73a1c537a8c796dde620e768921fe15e470f8ed1bb6722e43"
+    },
+    {
+      "bytes": 3558182,
+      "file": "objects-terrain-01.jsonl.gz",
+      "sha256": "0cbf23bd61e08f979cd327c8a102328b29ace66bc50a897f2844290a128be4a7"
+    },
+    {
+      "bytes": 25782,
+      "file": "objects-terrain-02.jsonl.gz",
+      "sha256": "3f3cf686cbfdee023c0ed0b6106a62d9932f275d254d1b21eeed08539ce6d80c"
+    },
+    {
+      "bytes": 208047,
+      "file": "objects-water-01.jsonl.gz",
+      "sha256": "3b9e3bca4f8c2618cfbf31caeca10da8c00a6319c7f4303b4f53c4fabf222453"
+    },
+    {
+      "bytes": 3702097,
+      "file": "osm-original.json.gz",
+      "sha256": "d834f15dfd1bd98dc8ba4135d9e39c094685f5a5e8cbf1d135f9ff506f297ef8"
+    },
+    {
+      "bytes": 1414737,
+      "file": "osm-projected-base.json.gz",
+      "sha256": "87675df04c36b30b846349a130712e9a366569b12453dff0423a028f9faaf9d3"
+    },
+    {
+      "bytes": 108301,
+      "file": "road_alignment_QA.json.gz",
+      "sha256": "cd82ed7c66ec71b160d787740b3d64c04ca85c3e53b52be5f740b7527847020e"
+    },
+    {
+      "bytes": 161,
+      "file": "web-comparison.json",
+      "sha256": "6b564c30f92fea075be08e04a0840ef34e3366a1bff364b38832b365e93ef0f1"
+    },
+    {
+      "bytes": 1503,
+      "file": "width_continuity_QA.json.gz",
+      "sha256": "b5ee949c1814566db4f22fb85757764733a7b8d1381f1fce96d7603318e9a765"
+    }
+  ],
+  "formatVersion": 1,
+  "origin_lonlat": [
+    127.085,
+    37.395
+  ],
+  "origin_utm": [
+    330487.915042654,
+    4140413.2150188717
+  ],
+  "runtimeMeshFiles": [
+    {
+      "file": "../assets-v3/mesh-00.bin.gz",
+      "indices": 23514,
+      "sha256": "012a460f7df0c2b9ce4d2bbaf70bce65621a39407a444fd256a98284e2470784",
+      "vertices": 15672
+    },
+    {
+      "file": "../assets-v3/mesh-01.bin.gz",
+      "indices": 101997,
+      "sha256": "71b980f2fc69540aa43389155ab72090a309a663f9b4a56106e7a05ab010903e",
+      "vertices": 74731
+    },
+    {
+      "file": "../assets-v3/mesh-02.bin.gz",
+      "indices": 113832,
+      "sha256": "c1fbb95dbeb37d9d07e694d91bde03599b21b791e11c1f9d86120bdc0efcba20",
+      "vertices": 75888
+    },
+    {
+      "file": "../assets-v3/mesh-03.bin.gz",
+      "indices": 147588,
+      "sha256": "56dba407f1fb20f754e69fbc812c79d1aa30221de67a2115c447c8b55a7613ad",
+      "vertices": 98162
+    },
+    {
+      "file": "../assets-v3/mesh-04.bin.gz",
+      "indices": 71412,
+      "sha256": "45f2871282068961410acc6375a8b7acfa854c2f851f1b762d1b65c8fcb9ed2c",
+      "vertices": 26059
+    },
+    {
+      "file": "../assets-v3/mesh-05.bin.gz",
+      "indices": 363,
+      "sha256": "c48918f554c69c36b239d73b4ec35d93a9ec4ed5830817e350f55e0741eee30a",
+      "vertices": 145
+    },
+    {
+      "file": "../assets-v3/mesh-06.bin.gz",
+      "indices": 7002,
+      "sha256": "8f27706f4bdaa9ec4100bd00e61921e6355dfdf054506940f2c1fa85906bceb8",
+      "vertices": 2805
+    },
+    {
+      "file": "../assets-v3/mesh-07.bin.gz",
+      "indices": 1249878,
+      "sha256": "e8b71f221f3175c402b431c077f7b317cc2628e83531392dfffc95b75785ebf8",
+      "vertices": 656354
+    },
+    {
+      "file": "../assets-v3/mesh-08.bin.gz",
+      "indices": 12330,
+      "sha256": "8d411cb3cb00bc05382db97b6b537d2494c6f40eedd14bfa851cf1442155cc46",
+      "vertices": 8220
+    },
+    {
+      "file": "../assets-v3/mesh-09.bin.gz",
+      "indices": 76530,
+      "sha256": "268f6271cfc1db6c3bbe804d7157e5be48227114924101da3219b096eeb4937d",
+      "vertices": 51020
+    },
+    {
+      "file": "../assets-v3/mesh-10.bin.gz",
+      "indices": 76530,
+      "sha256": "78b4da6f4d8890fa60671fe7af588c8690daf81c627109c59bc7bb4a410465d5",
+      "vertices": 51020
+    },
+    {
+      "file": "../assets-v3/mesh-11.bin.gz",
+      "indices": 4787064,
+      "sha256": "0a406c3ab7c78df4a27a1190dd8ef873779a55fcdc300cccd06115bc68d7b58d",
+      "vertices": 3191376
+    },
+    {
+      "file": "../assets-v3/mesh-12.bin.gz",
+      "indices": 137280,
+      "sha256": "95d4c06d9923d9776f979e2b9bb25fd47949bd886533a660255195bf4edbd4ce",
+      "vertices": 63225
+    },
+    {
+      "file": "../assets-v3/mesh-13.bin.gz",
+      "indices": 432,
+      "sha256": "34cae68209c6d6e207ef2206462b60a964f886c1a7830b6a90bb39363cb2d5d9",
+      "vertices": 288
+    },
+    {
+      "file": "../assets-v3/mesh-14.bin.gz",
+      "indices": 18,
+      "sha256": "30f6503522ea3af2225c30ad9a9fb7bc7e61aed7900606702054d4ad8cac4eaa",
+      "vertices": 12
+    },
+    {
+      "file": "../assets-v3/mesh-15.bin.gz",
+      "indices": 657,
+      "sha256": "c10e436e3cd09a0d6e5c29c81c808b2a0584c11574baa6b840d97943e28325b2",
+      "vertices": 401
+    },
+    {
+      "file": "../assets-v3/mesh-16.bin.gz",
+      "indices": 1104,
+      "sha256": "5e6a433cac88b908b4de7f94f79c747332d9e479a4c25b4ef8e8540ae55e8d5c",
+      "vertices": 736
+    },
+    {
+      "file": "../assets-v3/mesh-17.bin.gz",
+      "indices": 10500,
+      "sha256": "74c35df3fd081f7f66f2dce76f5af19c230b0057f252362fbf4113a35f4d002c",
+      "vertices": 6324
+    },
+    {
+      "file": "../assets-v3/mesh-18.bin.gz",
+      "indices": 1014,
+      "sha256": "ad047f3f5e13a3e4c1ae907d702e96d967acb2bf7db423709abcb46ffee03ce1",
+      "vertices": 676
+    },
+    {
+      "file": "../assets-v3/mesh-19.bin.gz",
+      "indices": 7800,
+      "sha256": "dc131d10f43db41a0214d7ad3ef57ef779c20d83aa18058b869ec05d54fc2e41",
+      "vertices": 2620
+    },
+    {
+      "file": "../assets-v3/mesh-20.bin.gz",
+      "indices": 215304,
+      "sha256": "97cd2063510a8c20dc81ac9d558c06a5dd531dd3cfd0829109590a8c2f432dd9",
+      "vertices": 138030
+    },
+    {
+      "file": "../assets-v3/mesh-21.bin.gz",
+      "indices": 714,
+      "sha256": "367e088b575f26b50dffcb0c99bb1518c649d18dfc5524de086444d05c15c587",
+      "vertices": 266
+    },
+    {
+      "file": "../assets-v3/mesh-22.bin.gz",
+      "indices": 17940,
+      "sha256": "d762edecec9e220e8993e5b9bc35e8557668eee4a0320a9eb5de1393a5ae6138",
+      "vertices": 3519
+    },
+    {
+      "file": "../assets-v3/mesh-23.bin.gz",
+      "indices": 1695,
+      "sha256": "f72711bb3fef9c9db16f5d84978a6fb422b7d5fa825fe4030cf384a5b78dd532",
+      "vertices": 1132
+    },
+    {
+      "file": "../assets-v3/mesh-24.bin.gz",
+      "indices": 427266,
+      "sha256": "2c7e545524626d4636e911add2edb7e8ffda32b2613d527deeed23b859ff05fa",
+      "vertices": 246205
+    },
+    {
+      "file": "../assets-v3/mesh-25.bin.gz",
+      "indices": 25380,
+      "sha256": "15b86831285faff7dbfd882a9272fc8ffc225b72d49c59a5d89890ad9abab538",
+      "vertices": 19326
+    },
+    {
+      "file": "../assets-v3/mesh-26.bin.gz",
+      "indices": 192033,
+      "sha256": "963f85841e4df838bc142cf365a271e375c53f2170ddfb93a997aaf7b8d99ba1",
+      "vertices": 39857
+    },
+    {
+      "file": "../assets-v3/mesh-27.bin.gz",
+      "indices": 69,
+      "sha256": "e40116a7354d1d4dc87dd89e1d2b7343c6b746423beb566b3e6bbd26f9e76f31",
+      "vertices": 31
+    },
+    {
+      "file": "../assets-v3/mesh-28.bin.gz",
+      "indices": 1824,
+      "sha256": "a60719dcd8a1bd09d49691935b6280019d8fd50ed32a10cbead5ef281c1c654c",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-29.bin.gz",
+      "indices": 21858,
+      "sha256": "8423d5fdd1c8d2799a0d94d368bb5d29e69ad2ec58b0e577c2455571731f693d",
+      "vertices": 15469
+    },
+    {
+      "file": "../assets-v3/mesh-30.bin.gz",
+      "indices": 21777,
+      "sha256": "ec62b7a76f9ecd2652bd112f3820b5ab4961dd7687a72d5f38f52658821b3063",
+      "vertices": 15496
+    },
+    {
+      "file": "../assets-v3/mesh-31.bin.gz",
+      "indices": 22521,
+      "sha256": "4113f7bf899f10e0666ce2d467c938a53b9a58b6d69aeeacc9bab162beffd423",
+      "vertices": 15686
+    },
+    {
+      "file": "../assets-v3/mesh-32.bin.gz",
+      "indices": 1824,
+      "sha256": "b1e0347ab4bc57395c55f72afa1071efb476522bdf520701695222996c73efd3",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-33.bin.gz",
+      "indices": 21699,
+      "sha256": "457c5816dc6a150d7299477ed437036de8b8eba7ed88fb1ab95572f9dd9e4725",
+      "vertices": 15403
+    },
+    {
+      "file": "../assets-v3/mesh-34.bin.gz",
+      "indices": 21936,
+      "sha256": "59b70c08c48283323471b26cfeef2e78d90de23a46b00b59d10e299f3d3c5591",
+      "vertices": 15570
+    },
+    {
+      "file": "../assets-v3/mesh-35.bin.gz",
+      "indices": 22521,
+      "sha256": "9628c686ea7afa4bb98230213f2f25d4de4d235f0a1720db531a2aa457888c79",
+      "vertices": 15685
+    },
+    {
+      "file": "../assets-v3/mesh-36.bin.gz",
+      "indices": 1824,
+      "sha256": "78afd14af7923daa649daf3aa52e0ed2aafb6884b9c38349d1e5c9127daebb14",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-37.bin.gz",
+      "indices": 22947,
+      "sha256": "82bcf24d6311c865173d7207af4575e8af0199ebcfb59a0f405c23571cf93422",
+      "vertices": 15721
+    },
+    {
+      "file": "../assets-v3/mesh-38.bin.gz",
+      "indices": 22260,
+      "sha256": "a21ee3f63bdac34112a559be34f15f02e0c61d9aba64274c7e45ae0190ed6ec5",
+      "vertices": 15571
+    },
+    {
+      "file": "../assets-v3/mesh-39.bin.gz",
+      "indices": 20949,
+      "sha256": "0228ae4bfcbb9c40026f0a7655654282dddc082d6e0a661fb370331b83d97298",
+      "vertices": 15211
+    },
+    {
+      "file": "../assets-v3/mesh-40.bin.gz",
+      "indices": 1824,
+      "sha256": "8042efd09fed32a92a37919a207704d3eb7db1e6db40e8d9fd6e8a12ce4fe033",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-41.bin.gz",
+      "indices": 21663,
+      "sha256": "542da751b17133ca640d987719f6a7f33ddf862035a8247074f840882657e947",
+      "vertices": 15458
+    },
+    {
+      "file": "../assets-v3/mesh-42.bin.gz",
+      "indices": 22242,
+      "sha256": "bae3dc926bbedc5de4f118fe586f49d79505342f79339a4edbf9c633e76a2cf1",
+      "vertices": 15516
+    },
+    {
+      "file": "../assets-v3/mesh-43.bin.gz",
+      "indices": 22251,
+      "sha256": "b0b7e6556e4dac80acc855882d65aed026a0d65822a8af6ac46150f2d35bea2a",
+      "vertices": 15540
+    },
+    {
+      "file": "../assets-v3/mesh-44.bin.gz",
+      "indices": 1824,
+      "sha256": "127732da486a191ea7c96ce29adcb57a270d312be274547fc74c7b9db5941a7f",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-45.bin.gz",
+      "indices": 22992,
+      "sha256": "1e511e5e41f3bf78e01467f5fe54f3d5caf535ee16513b0d79723572ba65ca21",
+      "vertices": 15766
+    },
+    {
+      "file": "../assets-v3/mesh-46.bin.gz",
+      "indices": 21585,
+      "sha256": "2097d50f2b0433ac61c2424485899784d5bc680eb519f9bb70b51708a8a3f796",
+      "vertices": 15446
+    },
+    {
+      "file": "../assets-v3/mesh-47.bin.gz",
+      "indices": 21579,
+      "sha256": "bac160dd01d3b14f0050dd9c66bad5bdd4d1ec300f826acde7d3a19392343b59",
+      "vertices": 15503
+    },
+    {
+      "file": "../assets-v3/mesh-48.bin.gz",
+      "indices": 1824,
+      "sha256": "fb88f05a79524ed7e3281390179ec190dac1e6768301b70c9972ce3c493aca12",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-49.bin.gz",
+      "indices": 21726,
+      "sha256": "d67c4ac9b1affc479a2b4ad629e31f7be760b39834ab0dd17c9f3f35e64dcb3d",
+      "vertices": 15411
+    },
+    {
+      "file": "../assets-v3/mesh-50.bin.gz",
+      "indices": 22188,
+      "sha256": "42efa3f1300be293d0f55aec39b4d21dc22edf598cd62304d864d6d2fcae5320",
+      "vertices": 15595
+    },
+    {
+      "file": "../assets-v3/mesh-51.bin.gz",
+      "indices": 22242,
+      "sha256": "ff8c18036bd3c7034136fc286480c190c78003c75d28eccab01535224b567d39",
+      "vertices": 15607
+    },
+    {
+      "file": "../assets-v3/mesh-52.bin.gz",
+      "indices": 1824,
+      "sha256": "e120ecb0a50f3ec0390d149a7b4d30343627f3560477772a71801adbaff41303",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-53.bin.gz",
+      "indices": 22188,
+      "sha256": "a50c44f3564359484be1b0c8ef88f45cee4f6801c7ebb7dd1a855ae40f7a7936",
+      "vertices": 15556
+    },
+    {
+      "file": "../assets-v3/mesh-54.bin.gz",
+      "indices": 22578,
+      "sha256": "86f674f8d3900d3f38fdfe185c02a77020526a2f579eb9a6770d6f789b6bda0e",
+      "vertices": 15782
+    },
+    {
+      "file": "../assets-v3/mesh-55.bin.gz",
+      "indices": 21390,
+      "sha256": "7bd6b62c621dc8c532876f4e08e8fd671f40fd010937c5d83206f85c8cd00b97",
+      "vertices": 15409
+    },
+    {
+      "file": "../assets-v3/mesh-56.bin.gz",
+      "indices": 1824,
+      "sha256": "5f32ae9812bdec4c749233d86df57c39db01f9fcb4bebf778082cc4a9dd1fba7",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-57.bin.gz",
+      "indices": 20643,
+      "sha256": "f86fede396be38f8de748812ccec3f7f86690c5e7b50c7121e20f82fcfdf4a45",
+      "vertices": 15116
+    },
+    {
+      "file": "../assets-v3/mesh-58.bin.gz",
+      "indices": 22302,
+      "sha256": "f95019888da8e6199438b98f5594173b1e3cb569aeb909698b9b50542eefc783",
+      "vertices": 15543
+    },
+    {
+      "file": "../assets-v3/mesh-59.bin.gz",
+      "indices": 23211,
+      "sha256": "01bea555b2ebcf045fd55b40aa7ae34885f0a3778e2c8ad118cadb9b5cbd10d6",
+      "vertices": 15963
+    },
+    {
+      "file": "../assets-v3/mesh-60.bin.gz",
+      "indices": 1824,
+      "sha256": "459d51c1fd5a1d76e3151feb15b761efc522ab4423bd18f2398f0c37b972a6f8",
+      "vertices": 456
+    },
+    {
+      "file": "../assets-v3/mesh-61.bin.gz",
+      "indices": 21888,
+      "sha256": "2f7e5a434df194ba54123a324977a2bca580f51f6b1bc084c2d996d243b9409d",
+      "vertices": 15571
+    },
+    {
+      "file": "../assets-v3/mesh-62.bin.gz",
+      "indices": 22542,
+      "sha256": "9b9c39a2ab634205b21dc69c9628ef5fa0016e0c0df0c99380f11253a51d533a",
+      "vertices": 15468
+    },
+    {
+      "file": "../assets-v3/mesh-63.bin.gz",
+      "indices": 21726,
+      "sha256": "715d71a7168b7449106ffab7a5b6ec6f8ebfcc9c5604b7efc52298b726a79b83",
+      "vertices": 15524
+    },
+    {
+      "file": "../assets-v3/mesh-64.bin.gz",
+      "indices": 1056,
+      "sha256": "7a0ecfaa82730554d27425645aac8acb8472ebde54c429a873db4b316f8d180d",
+      "vertices": 264
+    },
+    {
+      "file": "../assets-v3/mesh-65.bin.gz",
+      "indices": 36846,
+      "sha256": "9dbafd651a880d113220e6dc20d8c5cc5fd602620b71b36d104e4d649cce1f2f",
+      "vertices": 25697
+    },
+    {
+      "file": "../assets-v3/mesh-66.bin.gz",
+      "indices": 35577,
+      "sha256": "3ffd44a230fd22c6f73c1038cacdbd89cb66b31e846e83acdce4684a0d1cbabf",
+      "vertices": 25377
+    },
+    {
+      "file": "../assets-v3/mesh-67.bin.gz",
+      "indices": 36645,
+      "sha256": "0bc57171a4be94f873070e5d072ecb5bc846ac78eb62df56e9c60d01a957514f",
+      "vertices": 25763
+    },
+    {
+      "file": "../assets-v3/mesh-68.bin.gz",
+      "indices": 1056,
+      "sha256": "cdebe35555c5f19ca234e45601a4783145fe0e692d9d92b9c9e847fb18283cee",
+      "vertices": 264
+    },
+    {
+      "file": "../assets-v3/mesh-69.bin.gz",
+      "indices": 35766,
+      "sha256": "3afffd0525b987aeedc9705902dda26d8312b4bf79052281f60dee13cf3e8c60",
+      "vertices": 25414
+    },
+    {
+      "file": "../assets-v3/mesh-70.bin.gz",
+      "indices": 36015,
+      "sha256": "6614c5672f6e8a463019ae12ce4be56edbc974c7434ad32ab995fd247c565ccd",
+      "vertices": 25608
+    },
+    {
+      "file": "../assets-v3/mesh-71.bin.gz",
+      "indices": 37287,
+      "sha256": "ac967466595dfde0ccaf299db90a0d69966342886172b0d589e9b34f24dffe47",
+      "vertices": 25890
+    },
+    {
+      "file": "../assets-v3/mesh-72.bin.gz",
+      "indices": 1056,
+      "sha256": "b8e4fc1d82934dd341bf7e1fba8052480b94a325633e947187ae27bdecbb836f",
+      "vertices": 264
+    },
+    {
+      "file": "../assets-v3/mesh-73.bin.gz",
+      "indices": 36309,
+      "sha256": "a954cf199ae028ef448a34ba61df1aba7c071a0b5a38225c7662aaa7c1b29e3f",
+      "vertices": 25693
+    },
+    {
+      "file": "../assets-v3/mesh-74.bin.gz",
+      "indices": 36564,
+      "sha256": "0c3a2220686055418e5121ded9b80b88a8a16cb76645c048793f49a7501a20cc",
+      "vertices": 25651
+    },
+    {
+      "file": "../assets-v3/mesh-75.bin.gz",
+      "indices": 36195,
+      "sha256": "ab0e533b4b0c38dad1ead03ff5c5ce65cecf07133978a1e489a34894b04d5577",
+      "vertices": 25700
+    },
+    {
+      "file": "../assets-v3/mesh-76.bin.gz",
+      "indices": 12444,
+      "sha256": "f93b72d455bd969309699646239f466625582515af075dfd681896287c5f45ec",
+      "vertices": 4614
+    },
+    {
+      "file": "../assets-v3/mesh-77.bin.gz",
+      "indices": 66636,
+      "sha256": "6a295a79e5173f53d55f8749237cbf348b6689bdcd43742b648cf0600852f32d",
+      "vertices": 44424
+    },
+    {
+      "file": "../assets-v3/mesh-78.bin.gz",
+      "indices": 476655,
+      "sha256": "7e94e72c9294b5010a62f32f8f340ceb94cdb9acbedfc8201b7816d2f6aee6f9",
+      "vertices": 318495
+    },
+    {
+      "file": "../assets-v3/mesh-79.bin.gz",
+      "indices": 4368,
+      "sha256": "6b16b6e3440188309e8af05502ab42314f80443ec70250366e9ff3f3580bf812",
+      "vertices": 2912
+    },
+    {
+      "file": "../assets-v3/mesh-80.bin.gz",
+      "indices": 6990,
+      "sha256": "99f7f916e0257327354bbdf59f106b365e878463fc649001e574ff582b7a6e84",
+      "vertices": 6110
+    },
+    {
+      "file": "../assets-v3/mesh-81.bin.gz",
+      "indices": 2175,
+      "sha256": "5be7257f997e0d8e477dee9e2cd73a35a36fd7c9ae948937aad98fd01c930e9d",
+      "vertices": 2175
+    },
+    {
+      "file": "../assets-v3/mesh-82.bin.gz",
+      "indices": 1944,
+      "sha256": "f5e17f157fb9279f3c30254774a10aa27dcdbad1b3d10b8de2c8c69bdbb0b886",
+      "vertices": 1296
+    },
+    {
+      "file": "../assets-v3/mesh-83.bin.gz",
+      "indices": 9336,
+      "sha256": "659c78f6e4df7019c7a32f445e9831168b9053ce59edf684280cb212216c56d1",
+      "vertices": 6224
+    },
+    {
+      "file": "../assets-v3/mesh-84.bin.gz",
+      "indices": 3528,
+      "sha256": "c001ca164a28ad1760dafa17b8744054b12c67bde895273e35076bb9bfa644ec",
+      "vertices": 2352
+    },
+    {
+      "file": "../assets-v3/mesh-85.bin.gz",
+      "indices": 658458,
+      "sha256": "0cd2a1a82c3018a5beef2bf09f7d24d363d03b2de117ed8b5c06aad32685f5d1",
+      "vertices": 376582
+    },
+    {
+      "file": "../assets-v3/mesh-86.bin.gz",
+      "indices": 36,
+      "sha256": "45417b7be80446d9fe0d349ba29bc94f2b06ed19aa95a63b1b9e7a96a8cf9675",
+      "vertices": 24
+    },
+    {
+      "file": "../assets-v3/mesh-87.bin.gz",
+      "indices": 604896,
+      "sha256": "c41a6009b97babe06bb6ff66f5c6f6ef711a1e84535d49601b866736a2300b65",
+      "vertices": 187811
+    },
+    {
+      "file": "../assets-v3/mesh-88.bin.gz",
+      "indices": 17472,
+      "sha256": "ed1259a7e943cdcf7dabefacf361a2a3c1741f29269a04c0d4c70fadc22b26fd",
+      "vertices": 11474
+    },
+    {
+      "file": "../assets-v3/mesh-89.bin.gz",
+      "indices": 30,
+      "sha256": "14b65dc1dfc5d7673871862830ff98e631cb4e3cad189cce4e11f659d772d12d",
+      "vertices": 20
+    },
+    {
+      "file": "../assets-v3/mesh-90.bin.gz",
+      "indices": 588,
+      "sha256": "f5db9e0f3c103c526f679b064dd102f2bc4f0f89d419a65c80a8ebb332779df5",
+      "vertices": 392
+    },
+    {
+      "file": "../assets-v3/mesh-91.bin.gz",
+      "indices": 49248,
+      "sha256": "9590772004f3a60b6d4abe32088faeb049c74f3314c9e12613d23805593cad69",
+      "vertices": 30434
+    },
+    {
+      "file": "../assets-v3/mesh-92.bin.gz",
+      "indices": 49248,
+      "sha256": "52a75dc499846379c03d339bcb40e887f2626d19238e4732a682d933c4fc0feb",
+      "vertices": 31427
+    },
+    {
+      "file": "../assets-v3/mesh-93.bin.gz",
+      "indices": 84,
+      "sha256": "4c77c1932ecb80dc6df4266ce73d1c80308dd914761d8bd92871908fdce90f04",
+      "vertices": 45
+    },
+    {
+      "file": "../assets-v3/mesh-94.bin.gz",
+      "indices": 17091,
+      "sha256": "c0a23adbe8856987a4103fcb51fae65076c89a06ba674e3419f4397d3974d61a",
+      "vertices": 4139
+    },
+    {
+      "file": "../assets-v3/mesh-95.bin.gz",
+      "indices": 624,
+      "sha256": "1a15e26188455a39f9c81a8a9803a3aff00d15fcd5ffebcb6a1cd7b62797ba5e",
+      "vertices": 583
+    },
+    {
+      "file": "../assets-v3/mesh-96.bin.gz",
+      "indices": 1248,
+      "sha256": "4e180f971e7968831cd8cf3ac32abea2f7736a6cf556f48b326fd3f95a9497f7",
+      "vertices": 1143
+    },
+    {
+      "file": "../assets-v3/mesh-97.bin.gz",
+      "indices": 804006,
+      "sha256": "4845e9b0cabe222458c9140c0ceb4a1addab64c2cb70d7d6856a0e0de62c6c0f",
+      "vertices": 536004
+    },
+    {
+      "file": "../assets-v3/mesh-98.bin.gz",
+      "indices": 539325,
+      "sha256": "2a37b3f767306821ef0385e6920618a2b60330880e1982eae8468b377bf30296",
+      "vertices": 107100
+    },
+    {
+      "file": "../assets-v3/mesh-99.bin.gz",
+      "indices": 539043,
+      "sha256": "4f4ed79ad55889c750b5d2aff9a2a2f1d13e8f2de616dc623836195d1dd6d96e",
+      "vertices": 107044
+    },
+    {
+      "file": "../assets-v3/mesh-100.bin.gz",
+      "indices": 531852,
+      "sha256": "4283582a9ab04020f7d2258406eb6ed2615634bcd87c524b8a93b8bcfabcd98f",
+      "vertices": 105616
+    },
+    {
+      "file": "../assets-v3/mesh-101.bin.gz",
+      "indices": 527622,
+      "sha256": "19d871f3fe83fd94288c77509a472f0aa7680627acfbfd07c45a30a7c5cd4a66",
+      "vertices": 104776
+    },
+    {
+      "file": "../assets-v3/mesh-102.bin.gz",
+      "indices": 561321,
+      "sha256": "32d0cb86883371dc2c1d66de10919328d19a4b572f6561a2b691373bccd56c7e",
+      "vertices": 111468
+    },
+    {
+      "file": "../assets-v3/mesh-103.bin.gz",
+      "indices": 2178,
+      "sha256": "1c27e61e4948d3f1314861b771b518df59d6f24f4cbf177a15d84f818963ca3e",
+      "vertices": 904
+    },
+    {
+      "file": "../assets-v3/mesh-104.bin.gz",
+      "indices": 726,
+      "sha256": "91dfabd951905a9fac253349df84ae6fb70042c5aa65c87a3db11d8deb53ff27",
+      "vertices": 325
+    },
+    {
+      "file": "../assets-v3/mesh-105.bin.gz",
+      "indices": 168,
+      "sha256": "c9b470c00fc291d6d84ab26b3c3625f62b938de419b43bcfde122105e711f70f",
+      "vertices": 56
+    },
+    {
+      "file": "../assets-v3/mesh-106.bin.gz",
+      "indices": 1596,
+      "sha256": "7c5989714f0800839e8fad95aa6f979adaf1b02590ca38f93648d79d20d79afe",
+      "vertices": 1058
+    },
+    {
+      "file": "../assets-v3/mesh-107.bin.gz",
+      "indices": 3822,
+      "sha256": "b7066ac0e3f238f8415f8d35b5341329ebc90b777bdd5eda69e24312d5bef608",
+      "vertices": 2548
+    },
+    {
+      "file": "../assets-v3/mesh-108.bin.gz",
+      "indices": 110268,
+      "sha256": "49bde98b750c2c56ec4744f168a879bd505e9726bab5d8c46b456b9a1b0ca819",
+      "vertices": 73512
+    },
+    {
+      "file": "../assets-v3/mesh-109.bin.gz",
+      "indices": 38712,
+      "sha256": "db4337593bf1a19f9b0e44f4dee56098206195da48677ee443c5fc6a6a2217b4",
+      "vertices": 25045
+    },
+    {
+      "file": "../assets-v3/mesh-110.bin.gz",
+      "indices": 52704,
+      "sha256": "a954f66b7be494e5dcace9df6451942a77e7ae7b472b7bda5c67ca10746d0c5e",
+      "vertices": 26718
+    },
+    {
+      "file": "../assets-v3/mesh-111.bin.gz",
+      "indices": 12,
+      "sha256": "8f48e1f437adc1e456a56cc6fb4e23cded4ff506da6b164a6da96c614239ea04",
+      "vertices": 8
+    },
+    {
+      "file": "../assets-v3/mesh-112.bin.gz",
+      "indices": 6624,
+      "sha256": "3cf891e2023d2c958e2dbf2f0b6791828a7a1fc3bfe1fd04d5fc230ae03d6354",
+      "vertices": 4416
+    },
+    {
+      "file": "../assets-v3/mesh-113.bin.gz",
+      "indices": 1296,
+      "sha256": "14558311bd73411a87de7be04550d2ce0e69050d29f6491f73fb58e323fb2967",
+      "vertices": 864
+    },
+    {
+      "file": "../assets-v3/mesh-114.bin.gz",
+      "indices": 13236,
+      "sha256": "9a3f45adc972a8b7355f698a87f381a6c54da5fa4fe3f59faa1753fb715965b7",
+      "vertices": 7613
+    },
+    {
+      "file": "../assets-v3/mesh-115.bin.gz",
+      "indices": 13272,
+      "sha256": "f398ac4dcf4c7011c4b7556e22e81b04dafee5f222215bf05f33affaf75a176c",
+      "vertices": 4554
+    },
+    {
+      "file": "../assets-v3/mesh-116.bin.gz",
+      "indices": 528,
+      "sha256": "340a6138f376b05eeb3157915c80bd8b73bd70d0a19ab6d86c0aed11a978fa9f",
+      "vertices": 290
+    },
+    {
+      "file": "../assets-v3/mesh-117.bin.gz",
+      "indices": 312,
+      "sha256": "b600995166e34dedb09b4e473182a0591cf162639a7fd7a1756b45a3a4281eee",
+      "vertices": 208
+    },
+    {
+      "file": "../assets-v3/mesh-118.bin.gz",
+      "indices": 99966,
+      "sha256": "8bcc7feabe9423d7d4a638ad1628f23b74334eadf3feb16b5e7384fdaa255328",
+      "vertices": 66644
+    },
+    {
+      "file": "../assets-v3/mesh-119.bin.gz",
+      "indices": 27264,
+      "sha256": "ad9c5936f3b85ded0e2fe361bf08658b8794b8e8ce0b4c3c26e21890a1f4164b",
+      "vertices": 18176
+    },
+    {
+      "file": "../assets-v3/mesh-120.bin.gz",
+      "indices": 80892,
+      "sha256": "1d8015d54d41c8d223c2192aa765372c43176a0d33290e69fc5305dd6d1c613e",
+      "vertices": 37920
+    },
+    {
+      "file": "../assets-v3/mesh-121.bin.gz",
+      "indices": 53928,
+      "sha256": "64d7b5dbdee80d40b8e95c59ed99471bd1e284a77753d47bfd37442a78320204",
+      "vertices": 26756
+    },
+    {
+      "file": "../assets-v3/mesh-122.bin.gz",
+      "indices": 36,
+      "sha256": "35b95d334acf38f0c2d8d782ec4ad8a1abcabb0725245316a0d909612dce35c9",
+      "vertices": 24
+    },
+    {
+      "file": "../assets-v3/mesh-123.bin.gz",
+      "indices": 30,
+      "sha256": "24fca7b834d4b68172f857fb204572805a0207489994bb78d63abbfa657f2a69",
+      "vertices": 20
+    },
+    {
+      "file": "../assets-v3/mesh-124.bin.gz",
+      "indices": 2232,
+      "sha256": "4d6fdcc9dd6e252488c98ea24430556e17efe1e9d46b98a0fbc1badf6673925d",
+      "vertices": 1392
+    },
+    {
+      "file": "../assets-v3/mesh-125.bin.gz",
+      "indices": 1695,
+      "sha256": "805f3adc1c6a3d3c117ff63e3569db6d163540177c8bae67c381b46d49ba11cd",
+      "vertices": 948
+    },
+    {
+      "file": "../assets-v3/mesh-126.bin.gz",
+      "indices": 1134,
+      "sha256": "72630ae68707a156f53e25ee1be77eeb1ae0e03d78103b87d352152c9c806b22",
+      "vertices": 756
+    },
+    {
+      "file": "../assets-v3/mesh-127.bin.gz",
+      "indices": 20484,
+      "sha256": "1d2e293aa3640fc71959f2dd2d5fc9e3698d5b8b8d76fdd5c48aab8c2cc23612",
+      "vertices": 13656
+    },
+    {
+      "file": "../assets-v3/mesh-128.bin.gz",
+      "indices": 17028,
+      "sha256": "fe72be952783ea0b5eab067f70514970eb913587cb520511938b0ae2b6d3c31f",
+      "vertices": 11352
+    },
+    {
+      "file": "../assets-v3/mesh-129.bin.gz",
+      "indices": 951,
+      "sha256": "f068ae85829585db6652be3d4a261a4903c62defe888525a0a65361b663cab7b",
+      "vertices": 480
+    },
+    {
+      "file": "../assets-v3/mesh-130.bin.gz",
+      "indices": 744,
+      "sha256": "8be137f14890bd96b6f868a469607478c0bdc00ece5cd5c3439e084d21353466",
+      "vertices": 496
+    },
+    {
+      "file": "../assets-v3/mesh-131.bin.gz",
+      "indices": 19008,
+      "sha256": "b4c0bb0cdc46e43d43592fb3d6cca12c382f4a580413fe951f5f651124991a5a",
+      "vertices": 12672
+    },
+    {
+      "file": "../assets-v3/mesh-132.bin.gz",
+      "indices": 29556,
+      "sha256": "c12c1f627facc2073a71042e0272819d4757930aa35b0956e2481fe65f81ac6f",
+      "vertices": 19704
+    },
+    {
+      "file": "../assets-v3/mesh-133.bin.gz",
+      "indices": 1044,
+      "sha256": "dc262cf29818a11af4a58d791e2e7496a67fba5d46f11f194502f957d502b375",
+      "vertices": 696
+    },
+    {
+      "file": "../assets-v3/mesh-134.bin.gz",
+      "indices": 61488,
+      "sha256": "10a334118d469f293c81f677f08961451aee2a533aa46f9f328cfd4d01a28a45",
+      "vertices": 40992
+    },
+    {
+      "file": "../assets-v3/mesh-135.bin.gz",
+      "indices": 564,
+      "sha256": "d5a0cf0221f1d866670bd4206dbe168c802a515c588bb6b1eeff6cf54d059de1",
+      "vertices": 376
+    },
+    {
+      "file": "../assets-v3/mesh-136.bin.gz",
+      "indices": 190764,
+      "sha256": "5085ced6818ef29ddd35d01c51a7d3bb7fe09e26455e44e71ac313e1f9425971",
+      "vertices": 125072
+    },
+    {
+      "file": "../assets-v3/mesh-137.bin.gz",
+      "indices": 1536,
+      "sha256": "30460cdd39014b9110829e868456549e3e1587ee360c9d0d90f9463085bf0cf4",
+      "vertices": 1024
+    },
+    {
+      "file": "../assets-v3/mesh-138.bin.gz",
+      "indices": 30300,
+      "sha256": "dfce7055529789694cc1d54a2bdc98e5d1c4a4ed3c3a6b6b0732f61d38a06db7",
+      "vertices": 15638
+    },
+    {
+      "file": "../assets-v3/mesh-139.bin.gz",
+      "indices": 127032,
+      "sha256": "6fd50d11fb23090aba2b5b119d1c028fcb3321063962bb069bc9262b43accfa6",
+      "vertices": 83809
+    },
+    {
+      "file": "../assets-v3/mesh-140.bin.gz",
+      "indices": 48,
+      "sha256": "bcb74461a33f1949662674530fed9e5860f364bd4d7528fdeef96d438b7698c0",
+      "vertices": 32
+    },
+    {
+      "file": "../assets-v3/mesh-141.bin.gz",
+      "indices": 3744,
+      "sha256": "e9f7688ca4772284c540d81e7cc4af2c0c2614129dcc5f1b0acc3deef2acf3f6",
+      "vertices": 2496
+    },
+    {
+      "file": "../assets-v3/mesh-142.bin.gz",
+      "indices": 36,
+      "sha256": "473a69411fcf09f7a30562fa8d2415bc71b27c2c08c7c17f222d620d5f8a941b",
+      "vertices": 24
+    },
+    {
+      "file": "../assets-v3/mesh-143.bin.gz",
+      "indices": 66024,
+      "sha256": "dad87c3ea9ef610990bd0580c5fb8f5dcd03e99b147b28a73e78e3d718aa422c",
+      "vertices": 44016
+    },
+    {
+      "file": "../assets-v3/mesh-144.bin.gz",
+      "indices": 1758,
+      "sha256": "28937c5ac3e3aab20507cbef9c436574a4a5ed5c927a174101a021b12be247c0",
+      "vertices": 1509
+    },
+    {
+      "file": "../assets-v3/mesh-145.bin.gz",
+      "indices": 813,
+      "sha256": "22e32c9722d866bc3f3260064ec4d6efcdc02f5d7a13a65f8c71062d93d365d2",
+      "vertices": 711
+    },
+    {
+      "file": "../assets-v3/mesh-146.bin.gz",
+      "indices": 9402,
+      "sha256": "a698da0c78fdfc936ea07a15889a59432cd57fc0d82bc70504c4fac7939333ca",
+      "vertices": 7354
+    },
+    {
+      "file": "../assets-v3/mesh-147.bin.gz",
+      "indices": 6270,
+      "sha256": "c7c7123ff208549489a6d1d3c9396b534d75abb6e9165596a50dba3a8ad91397",
+      "vertices": 5598
+    },
+    {
+      "file": "../assets-v3/mesh-148.bin.gz",
+      "indices": 654,
+      "sha256": "3125e8d5ece9132bc0bec8e9a3ec849fb432d9cda9515f099a8923281fc5ba0c",
+      "vertices": 531
+    },
+    {
+      "file": "../assets-v3/mesh-149.bin.gz",
+      "indices": 6186,
+      "sha256": "0eb9590e97e70135d6df78e4e9e53e64c7b6e9d8cc1ab3fc8febca3eb16e3f57",
+      "vertices": 5773
+    },
+    {
+      "file": "../assets-v3/mesh-150.bin.gz",
+      "indices": 8847,
+      "sha256": "40d0f2823c77f4846bcd6faa45f6edeaa29bdaea424736e2725343a5039afaff",
+      "vertices": 8102
+    },
+    {
+      "file": "../assets-v3/mesh-151.bin.gz",
+      "indices": 4671,
+      "sha256": "24789df2af15037e3fdba5ee182079d893ba91a35826c05f6de4254b75693e40",
+      "vertices": 4176
+    },
+    {
+      "file": "../assets-v3/mesh-152.bin.gz",
+      "indices": 1544994,
+      "sha256": "1a8ab0e9ed859982fecf424e72f4af2e5aaaa8631b61b419d7733e2d3f0d4f11",
+      "vertices": 1027483
+    },
+    {
+      "file": "../assets-v3/mesh-153.bin.gz",
+      "indices": 96,
+      "sha256": "b97e81adb8cb84e8cb78f427b1988b18284f62b8522cb716c76d2f1688b8d561",
+      "vertices": 64
+    },
+    {
+      "file": "../assets-v3/mesh-154.bin.gz",
+      "indices": 818055,
+      "sha256": "8a7cd5e48ca904bdeec65fd1015ea4d3c581caf30a2ac367f0cc7d9c79aed934",
+      "vertices": 145556
+    },
+    {
+      "file": "../assets-v3/mesh-155.bin.gz",
+      "indices": 144,
+      "sha256": "aaee0e842c5d2058c841321fa503ef2eaeeaf0bb9c9bfd9867e6b92693e5f83f",
+      "vertices": 52
+    },
+    {
+      "file": "../assets-v3/mesh-156.bin.gz",
+      "indices": 30,
+      "sha256": "488aa4237ae03f39c25487327f240abfe690fce1badbcdb2c66125a7a72a7e6f",
+      "vertices": 20
+    },
+    {
+      "file": "../assets-v3/mesh-157.bin.gz",
+      "indices": 6,
+      "sha256": "c49c6fb52286268e9ef4b022a783d3d9a6790606386e82b96b9a478ef409d9aa",
+      "vertices": 4
+    },
+    {
+      "file": "../assets-v3/mesh-158.bin.gz",
+      "indices": 195,
+      "sha256": "b2ee7d4a017acca09b95c482dc73dfeaa9f5ec08b3fd39762d86305a3fbb0f77",
+      "vertices": 115
+    },
+    {
+      "file": "../assets-v3/mesh-159.bin.gz",
+      "indices": 57,
+      "sha256": "a6c7fb96af38bbbf42dd7e0bca628b0960e58d8978fcd73bfb71b11333180080",
+      "vertices": 23
+    },
+    {
+      "file": "../assets-v3/mesh-160.bin.gz",
+      "indices": 375,
+      "sha256": "42a070f8df179984649703194a98eb7034f1d90c87d98e37037d688af5fbc67e",
+      "vertices": 202
+    },
+    {
+      "file": "../assets-v3/mesh-161.bin.gz",
+      "indices": 105,
+      "sha256": "5e82c7f7f336bb346ea4f9a7840f5f5be81dc72ec5c93b8390a1daa2de075dc4",
+      "vertices": 45
+    },
+    {
+      "file": "../assets-v3/mesh-162.bin.gz",
+      "indices": 573,
+      "sha256": "8fba870d29880f16a6a461372a7d32ceea34058a1ea2462ecca73aea55991fde",
+      "vertices": 267
+    },
+    {
+      "file": "../assets-v3/mesh-163.bin.gz",
+      "indices": 120,
+      "sha256": "c4bf7202d8e224c2af904b723b961fe01e23d8eee20495a74031ee81b6c65811",
+      "vertices": 74
+    },
+    {
+      "file": "../assets-v3/mesh-164.bin.gz",
+      "indices": 291,
+      "sha256": "c22a2b29c5dc19a453f317dfffc5d9df3ed0205474972aac01e567e3101a5f4d",
+      "vertices": 144
+    },
+    {
+      "file": "../assets-v3/mesh-165.bin.gz",
+      "indices": 72,
+      "sha256": "cae4a04c5144d407cbd641f90c8f86f35f1ef6da5b45ae01bc695cee0aef7b60",
+      "vertices": 48
+    },
+    {
+      "file": "../assets-v3/mesh-166.bin.gz",
+      "indices": 30,
+      "sha256": "cfc8be9efe0ad0cb360658f873dbed64384ba002ea22bf246f6637a40811cd0e",
+      "vertices": 21
+    }
+  ],
+  "sourceDate": "2026-11-04"
+}

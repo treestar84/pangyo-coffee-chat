@@ -1,0 +1,17 @@
+{
+  "axis": "x east, y north, z up",
+  "horizontal_crs": "EPSG:32652 relative to [330487.915042654, 4140413.2150188717] m; see authoritative data/scene_data.json origin_utm",
+  "mapped_id_counts": {
+    "land": 604,
+    "roads": 6051,
+    "structures": 6561
+  },
+  "records": {
+    "land": 604,
+    "roads": 9077,
+    "structures": 7262,
+    "terrain": 4,
+    "water": 121
+  },
+  "source_file": "Pangyo_East_West_v3_final_review.blend"
+}

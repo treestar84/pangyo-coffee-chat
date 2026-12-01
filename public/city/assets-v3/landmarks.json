@@ -1,0 +1,685 @@
+[
+  {
+    "key": "ncsoft",
+    "name": "엔씨 판교 R&D센터",
+    "officialName": "엔씨(구 엔씨소프트) 판교 R&D센터",
+    "aliases": [
+      "NCSOFT R&D Center",
+      "NC 판교 R&D센터",
+      "엔씨소프트",
+      "NCSOFT",
+      "엔씨소프트"
+    ],
+    "sub": "다섯 부분의 높이·입면을 대조한 모델",
+    "position": [
+      2296.616,
+      247.147,
+      -179.28
+    ],
+    "target": [
+      2098.616,
+      58.747,
+      -443.28
+    ],
+    "labelPosition": [
+      2098.616,
+      102.647,
+      -443.28
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.buildingsmart.or.kr/thebim/pdf/The_BIM_06/TB_06_46_%EC%A7%80%EC%97%90%EC%8A%A4%EA%B1%B4%EC%84%A4%28%EC%A0%95%EC%97%B0%EC%84%9D%29.pdf",
+      "https://static-brand.ncsoft.com/ncsoft/p/_resource/download/esg/NC_ESG%20PLAYBOOK%202025_KOR.pdf",
+      "https://www.newswire.co.kr/newsRead.php?no=1016522&picno=578210",
+      "https://www.openstreetmap.org/way/694434544",
+      "https://www.openstreetmap.org/way/478539437",
+      "https://www.openstreetmap.org/way/478539439",
+      "https://www.openstreetmap.org/way/694434545",
+      "https://www.openstreetmap.org/way/694434546"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "694434544",
+      "478539437",
+      "478539439",
+      "694434545",
+      "694434546"
+    ]
+  },
+  {
+    "key": "ahnlab",
+    "name": "안랩",
+    "officialName": "안랩",
+    "aliases": [],
+    "sub": "공개 사진·지도 기반 외관 해석",
+    "position": [
+      2436.109,
+      254.394,
+      -285.078
+    ],
+    "target": [
+      2238.109,
+      63.744,
+      -549.078
+    ],
+    "labelPosition": [
+      2238.109,
+      104.894,
+      -549.078
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.haeahn.com/ko/project/detail.do?prjctSeq=633",
+      "https://blogsabo.ahnlab.com/955?category=221762",
+      "https://www.openstreetmap.org/way/477387896"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "477387896"
+    ]
+  },
+  {
+    "key": "nexon",
+    "name": "넥슨코리아 판교 사옥",
+    "officialName": "넥슨코리아",
+    "aliases": [],
+    "sub": "공개 사진·지도 기반 외관 해석",
+    "position": [
+      1851.649,
+      248.198,
+      -479.38
+    ],
+    "target": [
+      1653.649,
+      55.298,
+      -743.38
+    ],
+    "labelPosition": [
+      1653.649,
+      93.698,
+      -743.38
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://recruit.nexon.co.jp/blog/nk%E7%B4%B9%E4%BB%8B/",
+      "https://design.co.kr/article/108403/",
+      "https://www.openstreetmap.org/way/453505511"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "453505511"
+    ]
+  },
+  {
+    "key": "kakao_agit",
+    "name": "카카오 판교 아지트",
+    "officialName": "카카오 판교아지트",
+    "aliases": [],
+    "sub": "중앙 광장을 향해 열린 중정",
+    "position": [
+      2453.487,
+      254.481,
+      258.77
+    ],
+    "target": [
+      2255.487,
+      69.051,
+      -5.23
+    ],
+    "labelPosition": [
+      2255.487,
+      116.581,
+      -5.23
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://kiramonthly.com/2073",
+      "https://www.jll.com/ko-kr/newsroom/jll-kakao-new-building-pangyo",
+      "https://www.kakaocorp.com/page/detail/11342",
+      "https://www.openstreetmap.org/way/659687063"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "659687063"
+    ]
+  },
+  {
+    "key": "tech_one",
+    "name": "판교 테크원타워",
+    "officialName": "판교 테크원 타워",
+    "aliases": [],
+    "sub": "동측 상부 연결부와 열린 중정",
+    "position": [
+      2601.11,
+      254.023,
+      262.805
+    ],
+    "target": [
+      2403.11,
+      69.043,
+      -1.195
+    ],
+    "labelPosition": [
+      2403.11,
+      117.123,
+      -1.195
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://kiramonthly.com/2073",
+      "https://kind.krx.co.kr/external/2026/02/04/000866/20260204002482/00591.htm",
+      "https://www.cushmanwakefield.com/ko-kr/south-korea/news/2025/10/cushman-and-wakefield-successfully-completes-advisory-for-sale-of-pangyo-tech-one",
+      "https://www.openstreetmap.org/way/659687065"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "659687065"
+    ]
+  },
+  {
+    "key": "hwarang_park",
+    "name": "화랑공원",
+    "officialName": "화랑공원",
+    "aliases": [],
+    "sub": "지도상 수면·정원·보행 공간",
+    "position": [
+      2215.955,
+      521.152,
+      390.887
+    ],
+    "target": [
+      1765.865,
+      33.554,
+      -209.233
+    ],
+    "labelPosition": [
+      1765.865,
+      48.554,
+      -209.233
+    ],
+    "kind": "area",
+    "sourceUrls": [
+      "https://www.seongnam.go.kr/contents/down/History/HistoryOfSeongnamCity_10.pdf",
+      "https://snvision.seongnam.go.kr/5129",
+      "https://snvision.seongnam.go.kr/ins_photo.html?f_uid=8494&mode=view&psc=",
+      "https://www.openstreetmap.org/way/478540819"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "478540819"
+    ]
+  },
+  {
+    "key": "alphadom_city",
+    "name": "알파돔시티",
+    "officialName": "알파돔시티",
+    "aliases": [],
+    "sub": "여러 블록의 개발지구 · 중정·컬처밸리",
+    "position": [
+      2596.426,
+      471.381,
+      690.072
+    ],
+    "target": [
+      2194.968,
+      36.468,
+      154.793
+    ],
+    "labelPosition": [
+      2194.968,
+      51.468,
+      154.793
+    ],
+    "kind": "area",
+    "sourceUrls": [
+      "https://www.shalphareit.com/kr/sub/portfolio/assets_detail.php?idx=52",
+      "https://www.newswire.co.kr/newsRead.php?no=619029"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1087134310",
+      "1087134311",
+      "1306729813",
+      "1468711684",
+      "437195296",
+      "437195297",
+      "437195298",
+      "437195299",
+      "454615762",
+      "454615763",
+      "454615764",
+      "454615765",
+      "454615766",
+      "454615767",
+      "454615768",
+      "454681183",
+      "454681184",
+      "454681185",
+      "454681186",
+      "454681187",
+      "659687063",
+      "659687065"
+    ]
+  },
+  {
+    "key": "courtyard_pangyo",
+    "name": "코트야드 메리어트 판교",
+    "officialName": "코트야드 바이 메리어트 서울 판교 · 미래에셋 센터",
+    "aliases": [],
+    "sub": "미래에셋 센터 내 호텔 · 곡선 수직 핀",
+    "position": [
+      2483.044,
+      252.234,
+      36.569
+    ],
+    "target": [
+      2285.044,
+      66.984,
+      -227.431
+    ],
+    "labelPosition": [
+      2285.044,
+      114.734,
+      -227.431
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.marriott.com/en-us/hotels/selpn-courtyard-seoul-pangyo/overview/",
+      "https://junglim.com/courtyard-by-marriott-seoul-pangyo/",
+      "https://re1.miraeasset.com/upload/1528186337413.pdf",
+      "https://www.openstreetmap.org/way/342480631"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "342480631"
+    ],
+    "closeCamera": "V3 HR camera courtyard_pangyo"
+  },
+  {
+    "key": "gravity_pangyo",
+    "name": "그래비티 조선 판교",
+    "officialName": "그래비티 조선 서울 판교",
+    "aliases": [],
+    "sub": "밝은 피어·청색 유리·브론즈 띠",
+    "position": [
+      2552.53,
+      256.826,
+      233.858
+    ],
+    "target": [
+      2222.53,
+      73.376,
+      233.858
+    ],
+    "labelPosition": [
+      2222.53,
+      123.326,
+      233.858
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://grp.josunhotel.com/about/aboutUs.do",
+      "https://www.marriott.com/en-us/hotels/selay-gravity-josun-seoul-pangyo-autograph-collection/overview/",
+      "https://www.gansam.com/eng/works/work.php?idx=2143&ptype=view",
+      "https://www.shinsegaegroupnewsroom.com/gravity-seoul-pangyo-autograph-collection-2/",
+      "https://www.openstreetmap.org/way/1306729813"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1306729813"
+    ],
+    "closeCamera": "V3 HR camera gravity_pangyo"
+  },
+  {
+    "key": "pangyo_sk_hub",
+    "name": "판교역 SK HUB",
+    "officialName": "판교 SK HUB",
+    "aliases": [],
+    "sub": "지도상 8층 3개 동",
+    "position": [
+      2306.999,
+      263.229,
+      733.15
+    ],
+    "target": [
+      2108.999,
+      60.801,
+      469.15
+    ],
+    "labelPosition": [
+      2108.999,
+      87.555,
+      469.15
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.winche.co.kr/pages/web/product/product_construction_detail.asp?bSeq=63",
+      "https://www.seongnam.go.kr/contents/down/10236_1.pdf",
+      "https://www.openstreetmap.org/way/455074783",
+      "https://www.openstreetmap.org/way/455074780",
+      "https://www.openstreetmap.org/way/455074778"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "455074783",
+      "455074780",
+      "455074778"
+    ],
+    "closeCamera": "V3 HR camera pangyo_sk_hub"
+  },
+  {
+    "key": "prugio_grand_bleu",
+    "name": "판교푸르지오그랑블",
+    "officialName": "판교푸르지오그랑블",
+    "aliases": [],
+    "sub": "주요 주거단지 · 지도 기반 매스",
+    "position": [
+      2900.698,
+      355.01,
+      647.892
+    ],
+    "target": [
+      2613.122,
+      67.469,
+      264.457
+    ],
+    "labelPosition": [
+      2613.122,
+      113.469,
+      264.457
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.newswire.co.kr/newsRead.php?no=391168",
+      "https://www.codil.or.kr/filebank/original/RK/OTKCRK170077/OTKCRK170077.pdf"
+    ],
+    "modelStatus": "지도 기반 기본 매스 · v3 외관 정밀화 대상 아님",
+    "osmIds": [
+      "414758756",
+      "414758757",
+      "414758758",
+      "414758759",
+      "414760528",
+      "414760529",
+      "414760530",
+      "414760531",
+      "414760532",
+      "414760934",
+      "414760935",
+      "414877241",
+      "r6184276",
+      "r6184277"
+    ]
+  },
+  {
+    "key": "alpharium_residential",
+    "name": "판교 알파리움1·2단지",
+    "officialName": "판교 알파리움 주거단지",
+    "aliases": [],
+    "sub": "공개 사진·지도 기반 외관 해석",
+    "position": [
+      2412.105,
+      434.272,
+      586.161
+    ],
+    "target": [
+      2044.901,
+      68.947,
+      96.555
+    ],
+    "labelPosition": [
+      2044.901,
+      120.645,
+      96.555
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.nec.go.kr/files/docuzen/pdf/BBS_201705020157023590.pdf",
+      "https://unifur.co.kr/wp-content/uploads/DSS-2025-CAT-Web.pdf",
+      "https://www.openstreetmap.org/way/454615764",
+      "https://www.openstreetmap.org/way/454615765",
+      "https://www.openstreetmap.org/way/454615766",
+      "https://www.openstreetmap.org/way/454615767",
+      "https://www.openstreetmap.org/way/454615768",
+      "https://www.openstreetmap.org/way/454681183",
+      "https://www.openstreetmap.org/way/454681184",
+      "https://www.openstreetmap.org/way/454681185",
+      "https://www.openstreetmap.org/way/454681186",
+      "https://www.openstreetmap.org/way/454681187"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "454615764",
+      "454615765",
+      "454615766",
+      "454615767",
+      "454615768",
+      "454681183",
+      "454681184",
+      "454681185",
+      "454681186",
+      "454681187"
+    ]
+  },
+  {
+    "key": "first_hill_prugio",
+    "name": "판교 퍼스트힐 푸르지오",
+    "officialName": "판교 퍼스트힐 푸르지오",
+    "aliases": [],
+    "sub": "주요 주거단지 · 지도 기반 매스",
+    "position": [
+      -940.856,
+      614.683,
+      2781.984
+    ],
+    "target": [
+      -1364.786,
+      179.425,
+      2216.743
+    ],
+    "labelPosition": [
+      -1364.786,
+      225.425,
+      2216.743
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.samoo.com/home/works/view.do?cntntsSn=36208"
+    ],
+    "modelStatus": "지도 기반 기본 매스 · v3 외관 정밀화 대상 아님",
+    "osmIds": [
+      "1498123648",
+      "1498123650",
+      "1498123651",
+      "1498123652",
+      "1498123653",
+      "1498123655",
+      "1498123656",
+      "1498123657",
+      "1498123659",
+      "1498123660",
+      "1498123662",
+      "1498123663",
+      "1498123665",
+      "1498123666",
+      "1498123667",
+      "1498123668",
+      "1498123670",
+      "1498123672"
+    ]
+  },
+  {
+    "key": "walden_hills",
+    "name": "산운마을2단지 월든힐스",
+    "officialName": "산운마을2단지 월든힐스",
+    "aliases": [],
+    "sub": "산운2단지 9개 저층 동 · 높이는 추정",
+    "position": [
+      -1470.523,
+      403.379,
+      513.294
+    ],
+    "target": [
+      -1751.565,
+      111.686,
+      138.571
+    ],
+    "labelPosition": [
+      -1751.565,
+      139.292,
+      138.571
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://helinco.fi/en/urban-living/pan-gyo-housing",
+      "https://markmack.com/pangyo",
+      "https://www.pritzkerprize.com/sites/default/files/2024-02/Pritzker%20Prize%20Media%20Kit%202024.pdf",
+      "https://www.openstreetmap.org/way/1303210626",
+      "https://www.openstreetmap.org/way/1303210627",
+      "https://www.openstreetmap.org/way/1303210628",
+      "https://www.openstreetmap.org/way/1303210630",
+      "https://www.openstreetmap.org/way/1303210631",
+      "https://www.openstreetmap.org/way/1303210632",
+      "https://www.openstreetmap.org/way/1303210633",
+      "https://www.openstreetmap.org/way/1303210634",
+      "https://www.openstreetmap.org/way/1303210635"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1303210626",
+      "1303210627",
+      "1303210628",
+      "1303210630",
+      "1303210631",
+      "1303210632",
+      "1303210633",
+      "1303210634",
+      "1303210635"
+    ],
+    "closeCamera": "V3 HR camera walden_hills"
+  },
+  {
+    "key": "alphadom_tower",
+    "name": "알파돔타워",
+    "officialName": "알파돔타워",
+    "aliases": [],
+    "sub": "알파돔시티의 별도 오피스 동",
+    "position": [
+      2438.619,
+      256.254,
+      400.765
+    ],
+    "target": [
+      2240.619,
+      72.354,
+      136.765
+    ],
+    "labelPosition": [
+      2240.619,
+      121.754,
+      136.765
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://rei-korea.com/asset/asset.asp?act=sub_1_2&cno=227",
+      "https://www.openstreetmap.org/way/1087134311"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1087134311"
+    ]
+  },
+  {
+    "key": "greits_pangyo",
+    "name": "그레이츠 판교",
+    "officialName": "그레이츠 판교",
+    "aliases": [],
+    "sub": "둥근 유리 입면과 캡슐형 저층부",
+    "position": [
+      2601.298,
+      256.044,
+      401.945
+    ],
+    "target": [
+      2403.298,
+      71.694,
+      137.945
+    ],
+    "labelPosition": [
+      2403.298,
+      120.544,
+      137.945
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.shalphareit.com/kr/sub/portfolio/assets_detail.php?idx=52",
+      "https://www.openstreetmap.org/way/1087134310"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1087134310"
+    ]
+  },
+  {
+    "key": "solid_space",
+    "name": "SOLiD Space",
+    "officialName": "SOLiD Space",
+    "aliases": [],
+    "sub": "안랩과 구분되는 별도 동",
+    "position": [
+      2492.136,
+      251.69,
+      -283.409
+    ],
+    "target": [
+      2294.136,
+      61.04,
+      -547.409
+    ],
+    "labelPosition": [
+      2294.136,
+      102.19,
+      -547.409
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://www.haeahn.com/ko/project/detail.do?prjctSeq=633",
+      "https://www.openstreetmap.org/way/477387897"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "477387897"
+    ]
+  },
+  {
+    "key": "culture_valley",
+    "name": "알파돔시티 컬처밸리",
+    "officialName": "알파돔시티 컬처밸리",
+    "aliases": [],
+    "sub": "지도 외곽을 유지한 3층 보행 연결부",
+    "position": [
+      2325,
+      220,
+      -200
+    ],
+    "target": [
+      2317.007,
+      50.1,
+      82.67
+    ],
+    "labelPosition": [
+      2317.007,
+      64.762,
+      82.67
+    ],
+    "kind": "building",
+    "sourceUrls": [
+      "https://kiramonthly.com/2073",
+      "https://www.openstreetmap.org/way/1468711684"
+    ],
+    "modelStatus": "v3 공개 자료 기반 외관 해석 · 치수·재질은 일부 추정",
+    "osmIds": [
+      "1468711684"
+    ]
+  }
+]

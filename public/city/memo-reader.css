@@ -1,0 +1,124 @@
+/* The reader is one sheet of paper. Keep these overrides scoped to reading. */
+body #communityDialog.memo-sticky-reader {
+  --reader-top: clamp(84px, 14dvh, 128px);
+  position: fixed; inset: var(--reader-top) auto auto 50%; z-index: 12;
+  box-sizing: border-box; width: min(340px, calc(100vw - 32px));
+  max-width: calc(100vw - env(safe-area-inset-left) - env(safe-area-inset-right) - 24px);
+  max-height: calc(100dvh - var(--reader-top) - max(24px, env(safe-area-inset-bottom)));
+  min-height: 180px; margin: 0; padding: 10px 24px 29px;
+  transform: translateX(-50%); border: 0; border-radius: 2px 2px 21px 2px;
+  background-color: #fff0ad; background-image: none; color: #352f20;
+  box-shadow: 0 12px 28px #192d2130, 0 2px 3px #4f452522;
+  font: 14px/1.65 var(--round); overflow-x: hidden; overflow-y: auto;
+  overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #837c59 transparent;
+  scroll-padding: 14px; isolation: isolate; -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+body #communityDialog.memo-sticky-reader::backdrop { background: transparent; backdrop-filter: none; }
+body #communityDialog.memo-sticky-reader::before {
+  content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  border-radius: inherit; opacity: var(--wear, 0);
+  background: repeating-linear-gradient(8deg, transparent 0 30px, #705a270a 30px 31px, transparent 31px 60px);
+}
+body #communityDialog.memo-sticky-reader::after {
+  content: ''; position: absolute; right: 0; bottom: 0; width: 22px; height: 22px;
+  pointer-events: none; border-radius: 1px 0 20px 0;
+  background: linear-gradient(135deg, #76662d20, #bbaa6870 48%, #fff9ddaa 50%);
+  box-shadow: -1px -1px 2px #68572614;
+}
+body #communityDialog.memo-sticky-reader [hidden],
+body #communityDialog.memo-sticky-reader .hidden,
+body #communityDialog.memo-sticky-reader > .memo-info,
+body #communityDialog.memo-sticky-reader > .memo-browse { display: none !important; }
+body #communityDialog.memo-sticky-reader .memo-top {
+  display: flex; justify-content: flex-end; align-items: center; height: 44px;
+  min-height: 44px; margin: 0 -14px 5px 0; padding: 0; gap: 0;
+}
+body #communityDialog.memo-sticky-reader #memoTitle {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+body #communityDialog.memo-sticky-reader #memoClose,
+body #communityDialog.memo-sticky-reader .memo-reader-menu > summary {
+  box-sizing: border-box; width: 44px; min-width: 44px; height: 44px; min-height: 44px;
+  display: grid; place-items: center; padding: 0; margin: 0;
+  background: transparent; border: 0; border-radius: 4px; color: #51492f;
+  box-shadow: none; font: 26px/1 system-ui,sans-serif; cursor: pointer; list-style: none;
+}
+body #communityDialog.memo-sticky-reader .memo-reader-menu > summary {
+  position: absolute; top: 10px; right: 56px; font-size: 26px;
+}
+body #communityDialog.memo-sticky-reader summary::-webkit-details-marker { display: none; }
+body #communityDialog.memo-sticky-reader #memoClose:hover,
+body #communityDialog.memo-sticky-reader .memo-reader-menu > summary:hover,
+body #communityDialog.memo-sticky-reader .memo-reader-menu[open] > summary { background: #55481912; }
+body #communityDialog.memo-sticky-reader #memoInspectPaper {
+  width: auto; min-width: 0; margin: 0; padding: 0; border: 0; border-radius: 0;
+  background: transparent !important; box-shadow: none; color: #352f20;
+}
+body #communityDialog.memo-sticky-reader #memoInspectPaper::before,
+body #communityDialog.memo-sticky-reader #memoInspectPaper::after { display: none; }
+body #communityDialog.memo-sticky-reader .memo-paper-note {
+  display: block; margin: 0; padding: 4px 0 12px; min-height: 88px;
+  font: 23px/1.65 var(--round); letter-spacing: -.2px; color: #352f20;
+  white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word;
+  max-height: none; overflow: visible; -webkit-line-clamp: unset;
+}
+body #communityDialog.memo-sticky-reader .memo-paper-area,
+body #communityDialog.memo-sticky-reader .memo-paper-time { display: none; }
+body #communityDialog.memo-sticky-reader #memoFeedback {
+  margin: 0; padding: 0; font: 13px/1.6 system-ui,sans-serif;
+  color: #48452c; overflow-wrap: anywhere;
+}
+body #communityDialog.memo-sticky-reader #memoFeedback:not(:empty) { margin: 0 0 12px; }
+body #communityDialog.memo-sticky-reader #memoFeedback.error { color: #7d2719; }
+body #communityDialog.memo-sticky-reader .memo-reader-menu { margin: 0; padding: 0; border: 0; }
+body #communityDialog.memo-sticky-reader .memo-reader-menu-content {
+  padding: 12px 0 0; margin-top: 9px; border-top: 1px solid #5b512b40;
+  display: flex; flex-direction: column; gap: 8px; color: #393921;
+}
+body #communityDialog.memo-sticky-reader #memoReaderMeta {
+  margin: 0 0 3px; color: #514b32; font: 12px/1.65 system-ui,sans-serif;
+  overflow-wrap: anywhere; white-space: normal;
+}
+body #communityDialog.memo-sticky-reader .memo-reader-menu:not([open]) > .memo-reader-menu-content { display: none; }
+body #communityDialog.memo-sticky-reader #memoReactions {
+  display: flex; flex-wrap: wrap; gap: 8px; margin: 0;
+}
+body #communityDialog.memo-sticky-reader #memoSafety { display: flex; flex-direction: column; gap: 8px; }
+body #communityDialog.memo-sticky-reader :is(.memo-reader-menu-content button, #memoReaderRetry) {
+  box-sizing: border-box; min-height: 44px; min-width: 44px; max-width: 100%;
+  padding: 10px 12px; margin: 0; border: 1px solid #70663b55; border-radius: 5px;
+  background: #fffdf02e; color: #393921; box-shadow: none;
+  font: 13px/1.6 system-ui,sans-serif; white-space: normal; overflow-wrap: anywhere;
+  text-decoration: none;
+}
+body #communityDialog.memo-sticky-reader #memoAnchorActions button { width: 100%; }
+body #communityDialog.memo-sticky-reader #memoReactions button { flex: 1 0 60px; font-size: 16px; }
+body #communityDialog.memo-sticky-reader #memoReactions button[aria-pressed=true] {
+  background: #37533c; color: #fffdf0; border-color: #37533c;
+}
+body #communityDialog.memo-sticky-reader #memoSafety select {
+  box-sizing: border-box; width: 100%; min-height: 44px; padding: 9px;
+  margin: 0; border: 1px solid #70663b66; border-radius: 5px;
+  background: #fffdf0; color: #393921; font: 16px/1.5 system-ui,sans-serif;
+}
+body #communityDialog.memo-sticky-reader #memoReaderRetry { width: 100%; margin-top: 10px; }
+body #communityDialog.memo-sticky-reader :is(button,summary,select):focus-visible {
+  outline: 3px solid #244b3e; outline-offset: 2px;
+}
+@media (max-width: 360px) {
+  body #communityDialog.memo-sticky-reader { width: calc(100vw - 28px); padding-left: 20px; padding-right: 20px; }
+  body #communityDialog.memo-sticky-reader .memo-top { margin-right: -10px; }
+  body #communityDialog.memo-sticky-reader .memo-paper-note { font-size: 22px; }
+}
+@media (max-height: 540px) {
+  body #communityDialog.memo-sticky-reader { --reader-top: max(16px, calc(env(safe-area-inset-top) + 8px)); }
+}
+@media (forced-colors: active) {
+  body #communityDialog.memo-sticky-reader { background: Canvas !important; color: CanvasText; border: 1px solid CanvasText; box-shadow: none; }
+  body #communityDialog.memo-sticky-reader::before,
+  body #communityDialog.memo-sticky-reader::after { display: none; }
+  body #communityDialog.memo-sticky-reader :is(.memo-paper-note,#memoFeedback,button,summary,select) { color: CanvasText; }
+  body #communityDialog.memo-sticky-reader :is(button,select) { border-color: ButtonText; }
+  body #communityDialog.memo-sticky-reader :is(button,summary,select):focus-visible { outline-color: Highlight; }
+}
